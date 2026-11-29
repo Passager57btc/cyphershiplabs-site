@@ -66,3 +66,5 @@
 }
 /* Blueprints en vente : même fond cuivré que le Grimoire (29 nov.) ; ceux en préparation restent bleu nuit */
 .blueprint-next.is-live{border-color:#e3b16848;background:linear-gradient(115deg,rgba(35,32,31,.9),rgba(11,21,33,.94))}
+/* Blueprints (29 nov., David) : bloc de gauche aligné en haut sur la liste 01–05, sur grand écran */
+@media(min-width:801px){.home-offer .offer-hero .hero-grid{align-items:start}.home-offer .offer-hero .hero-copy,.home-offer .offer-range{align-self:start}}
