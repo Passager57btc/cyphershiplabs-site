@@ -287,3 +287,5 @@
 .page-agentic .crew-teaser-card .crew-name{font-size:22px}
 .page-agentic .crew-teaser-card .crew-desc{font-size:16px}
 }
+/* Blueprints en vente : fond cuivré, les autres restent bleu nuit (29 nov.) */
+.page-blueprints .bp-card.is-live { border-color:#e3b16848; background:linear-gradient(115deg,rgba(35,32,31,.9),rgba(11,21,33,.94)); }
