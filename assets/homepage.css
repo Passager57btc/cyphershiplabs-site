@@ -242,3 +242,6 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 @media(max-width:800px){
 .home-offer .section-heading{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "title" "intro";row-gap:24px;column-gap:0}
 }
+
+/* Alignement optique (David, 30 nov.) : le jambage du B de « Building » commence ~5 px après le bord ; on le ramène sous « Systems & Automation Lab ». */
+#hero-title{margin-left:-.068em}
