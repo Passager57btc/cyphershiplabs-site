@@ -54,6 +54,29 @@
   object-position: 56% center;
 }
 
+.gaspard-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.gaspard-panel .gaspard-figure img {
+  flex: 1 1 auto;
+  height: auto;
+}
+
+.gaspard-figure figcaption {
+  padding: .65rem 1rem;
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: #131827;
+  border-top: 1px solid rgba(141, 163, 200, .18);
+}
+
 .gaspard-plans {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
