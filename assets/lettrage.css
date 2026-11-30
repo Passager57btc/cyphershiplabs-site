@@ -12,3 +12,6 @@
 .range-item{grid-template-columns:44px 1fr}
 @media(max-width:800px){.range-item{grid-template-columns:44px 1fr auto}}
 @media(max-width:480px){.range-item{grid-template-columns:40px 1fr}.blueprint-next .product-mark{font-size:26px}}
+.range-name{display:block;color:#F1F0FF}
+.range-name .mark-svg{height:.62em;margin:.28em 0 .18em}
+.home-book .book-star{position:absolute;top:24px;right:24px;color:var(--flare,#E3B168);font-size:26px;line-height:1}
