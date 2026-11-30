@@ -123,3 +123,39 @@
     min-height: 0;
   }
 }
+
+/* Portrait de Gaspard (le Brain) posé sur l'image de Pyxis (le Gear) — David, 1er déc. */
+.gaspard-figure { position: relative; }
+.gaspard-brain {
+  position: absolute;
+  left: clamp(.75rem, 2vw, 1.4rem);
+  bottom: clamp(.75rem, 2vw, 1.4rem);
+  z-index: 1;
+  width: clamp(7rem, 26%, 11rem);
+  border: 1px solid rgba(141, 163, 200, .35);
+  border-radius: .75rem;
+  overflow: hidden;
+  background: #131827;
+  box-shadow: 0 .8rem 2rem rgba(0, 0, 0, .45);
+}
+.gaspard-panel .gaspard-brain img {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 30%;
+}
+.gaspard-brain-label {
+  display: block;
+  padding: .45rem .7rem;
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--flare);
+}
+@media (max-width: 800px) {
+  .gaspard-brain { width: 6.5rem; left: .6rem; bottom: .6rem; border-radius: .6rem; }
+  .gaspard-brain-label { padding: .3rem .5rem; font-size: .58rem; letter-spacing: .02em; white-space: nowrap; }
+}
