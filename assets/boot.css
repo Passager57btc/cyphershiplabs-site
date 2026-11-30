@@ -1,0 +1,11 @@
+/* Écran de chargement de l'accueil (repris du site d'origine, 22 août 2026) */
+#boot{position:fixed;inset:0;z-index:10000;background:var(--void);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;animation:boot-out .5s ease 1.3s forwards}
+#boot .mark{width:40px;height:40px;border:1px solid var(--ion);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(95,192,214,.35);animation:boot-pulse 1.4s ease-in-out infinite}
+#boot .mark::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--ion)}
+#boot .label{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.15em;color:var(--muted);text-transform:uppercase}
+#boot .bar{width:180px;height:2px;background:var(--line);overflow:hidden;border-radius:2px}
+#boot .bar::after{content:"";display:block;height:100%;width:0;background:var(--ion);animation:boot-fill 1.1s ease forwards}
+@keyframes boot-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.15);opacity:.7}}
+@keyframes boot-fill{to{width:100%}}
+@keyframes boot-out{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion:reduce){#boot{display:none}}
