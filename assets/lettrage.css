@@ -1,7 +1,7 @@
 /* Lettrage des produits (FLT, BP) — 30 nov. 2026 */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .mark-svg{display:block;height:.72em;width:auto;max-width:100%;overflow:visible}
-.code-cu{color:var(--flare,#E3B168)}
+.code-cu,.fleet-code{color:var(--flare,#E3B168)}
 .gaspard-fleet .fleet-code{margin:0 0 .7rem}
 .gaspard-copy h2.mark-title{margin:0 0 1.1rem}
 .gaspard-copy h2.mark-title .mark-svg{height:.66em}
