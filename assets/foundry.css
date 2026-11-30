@@ -6,16 +6,16 @@
 .page-foundry .foundry-panel .gaspard-copy>p{max-width:46ch}
 .page-foundry .foundry-features{list-style:none;margin:1.2rem 0 0;padding:0;max-width:46ch;color:var(--muted)}
 .page-foundry .foundry-features li{position:relative;padding:.55rem 0 .55rem 1.5rem;border-top:1px solid rgba(141,163,200,.18)}
-.page-foundry .foundry-features li:before{content:'';position:absolute;left:.2rem;top:1.12rem;width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.page-foundry .foundry-ways-title{margin:clamp(1.8rem,4vw,2.8rem) 0 1rem;font-family:var(--font-mono);font-size:12px;font-weight:400;line-height:1.5;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent)}
+.page-foundry .foundry-features li:before{content:'';position:absolute;left:.2rem;top:1.12rem;width:6px;height:6px;border-radius:50%;background:var(--ion)}
+.page-foundry .foundry-ways-title{margin:clamp(1.8rem,4vw,2.8rem) 0 1rem;font-family:var(--font-mono);font-size:12px;font-weight:400;line-height:1.5;letter-spacing:1.7px;text-transform:uppercase;color:var(--ion)}
 .page-foundry .foundry-ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
-.page-foundry .foundry-way{padding:1.4rem 1.5rem;border:1px solid rgba(141,163,200,.22);border-top:2px solid rgba(227,177,104,.3);border-radius:.8rem;background:#131827}
+.page-foundry .foundry-way{padding:1.4rem 1.5rem;border:1px solid rgba(141,163,200,.22);border-top:2px solid rgba(95,192,214,.3);border-radius:.8rem;background:#131827}
 .page-foundry .foundry-way .fleet-code{margin:0 0 .5rem}
 .page-foundry .foundry-way h4{margin:0 0 .5rem;font-family:var(--font-display);font-size:24px;font-weight:500;letter-spacing:-.035em;line-height:1.2;color:var(--text)}
 .page-foundry .foundry-way p:not(.eyebrow){margin:0 0 .8rem;color:var(--muted)}
-.page-foundry .foundry-way .text-link{color:var(--accent);border-bottom:1px solid rgba(227,177,104,.45)}
+.page-foundry .foundry-way .text-link{color:var(--ion);border-bottom:1px solid rgba(95,192,214,.45)}
 .page-foundry .foundry-cta{margin-top:1.1rem}
-.page-foundry .foundry-availability{max-width:46ch;margin:1.8rem 0 0;padding-left:1rem;border-left:2px solid var(--accent);color:#f4e9dc}
+.page-foundry .foundry-availability{max-width:46ch;margin:1.8rem 0 0;padding-left:1rem;border-left:2px solid var(--ion);color:#f4e9dc}
 .page-foundry .foundry-figure{margin:0;display:flex;flex-direction:column;min-width:0}
 .page-foundry .foundry-figure img{flex:1 1 auto;min-height:20rem}
 .page-foundry .foundry-figure figcaption{padding:.65rem 1rem;font-family:var(--font-mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:#131827;border-top:1px solid rgba(141,163,200,.18)}
@@ -31,15 +31,15 @@
 .future-direction-card.is-link{position:relative;transition:border-color .2s ease,background-color .2s ease}
 .future-direction-card.is-link h2 a:after{content:'';position:absolute;inset:0;border-radius:10px}
 .future-direction-card.is-link h2 a:focus-visible{outline:none}
-.future-direction-card.is-link:focus-within{outline:2px solid var(--accent);outline-offset:4px}
-.future-direction-card.is-link:hover{border-color:rgba(227,177,104,.5);border-top-color:var(--accent)}
-.future-direction-card.is-link h2 a{border-bottom:1px solid rgba(227,177,104,.45)}
+.future-direction-card.is-link:focus-within{outline:2px solid var(--ion);outline-offset:4px}
+.future-direction-card.is-link:hover{border-color:rgba(95,192,214,.5);border-top-color:var(--ion)}
+.future-direction-card.is-link h2 a{border-bottom:1px solid rgba(95,192,214,.45)}
 @media(prefers-reduced-motion:reduce){.future-direction-card.is-link{transition:none}}
 
 .page-foundry .foundry-features-intro{margin:1.2rem 0 .3rem;font-family:var(--font-mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .h1-ion{color:var(--ion)}
 .home-foundry-panel .home-foundry-ways{align-self:center;padding:clamp(1.45rem,5vw,4rem);border-left:1px solid rgba(141,163,200,.18)}
-.home-foundry-ways h3.eyebrow{margin:0 0 1.2rem;font-family:var(--font-mono);font-size:12px;font-weight:400;line-height:1.5;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent)}
+.home-foundry-ways h3.eyebrow{margin:0 0 1.2rem;font-family:var(--font-mono);font-size:12px;font-weight:400;line-height:1.5;letter-spacing:1.7px;text-transform:uppercase;color:var(--flare)}
 .home-foundry-way{padding:1.2rem 0;border-top:1px solid rgba(141,163,200,.18)}
 .home-foundry-way .fleet-code{margin:0 0 .5rem}
 .home-foundry-way h4{margin:0 0 .5rem;font-family:var(--font-display);font-size:24px;font-weight:500;letter-spacing:-.035em;line-height:1.2;color:var(--text)}
