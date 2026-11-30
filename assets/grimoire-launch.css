@@ -34,7 +34,6 @@
 .page-grimoire .offer-state i{width:5px;height:5px;background:var(--ion);border-radius:50%}
 .page-grimoire main .offer-price{font:500 clamp(42px,5vw,62px)/1.1 var(--font-display);color:var(--text);letter-spacing:-.05em;margin:28px 0 16px}
 .page-grimoire .offer-price>span{font:11px/1.5 var(--font-mono);letter-spacing:.05em;color:var(--quiet);margin-left:14px}
-.page-grimoire .offer-founder{color:var(--text);font-size:17px;margin:0 0 12px}
 .page-grimoire main .offer-next{font-size:15px;color:var(--quiet);margin:0 0 28px}
 .page-grimoire .grimoire-offer .button{width:100%;justify-content:space-between;min-height:48px;box-sizing:border-box;gap:12px}
 .page-grimoire main .offer-notice{font-size:13px;line-height:1.75;margin:20px 0 0;color:var(--quiet)}
