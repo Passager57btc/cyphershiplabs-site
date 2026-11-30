@@ -1,0 +1,41 @@
+/* Page The Foundry — 30 nov. 2026. Aucune nouvelle couleur ni police : variables du site. */
+.page-foundry .foundry-hero{padding-block:clamp(3rem,7vw,6rem) clamp(1.5rem,3vw,2.5rem)}
+.page-foundry .foundry-hero .eyebrow{margin:0 0 1.15rem}
+.page-foundry .foundry-hero h1{margin:0 0 1.2rem;font-size:clamp(2.5rem,6vw,5rem);line-height:1.02;color:var(--text)}
+.page-foundry .foundry-intro{max-width:54ch;margin:0;color:#c5cada;font-size:clamp(1.05rem,2vw,1.3rem)}
+.page-foundry .foundry-gear{padding-block:clamp(1.5rem,3vw,2.5rem) clamp(2rem,4vw,3.5rem)}
+.page-foundry .foundry-panel{align-items:stretch}
+.page-foundry .foundry-panel .gaspard-copy h2{margin:0 0 1rem;font-size:clamp(1.75rem,3.2vw,2.6rem);line-height:1.1;color:var(--text)}
+.page-foundry .foundry-panel .fleet-code{margin:0 0 .7rem}
+.page-foundry .foundry-panel .gaspard-copy>p{max-width:46ch}
+.page-foundry .foundry-features{list-style:none;margin:1.2rem 0 0;padding:0;max-width:46ch;color:#c5cada}
+.page-foundry .foundry-features li{position:relative;padding:.55rem 0 .55rem 1.5rem;border-top:1px solid rgba(141,163,200,.18)}
+.page-foundry .foundry-features li:before{content:'';position:absolute;left:.2rem;top:1.12rem;width:6px;height:6px;border-radius:50%;background:var(--ion)}
+.page-foundry .foundry-ways-title{margin:clamp(1.8rem,4vw,2.8rem) 0 1rem;font-family:var(--font-mono);font-size:.9rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.page-foundry .foundry-ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+.page-foundry .foundry-way{padding:1.4rem 1.5rem;border:1px solid rgba(141,163,200,.22);border-top:2px solid rgba(95,192,214,.3);border-radius:.8rem;background:#131827}
+.page-foundry .foundry-way .fleet-code{margin:0 0 .5rem}
+.page-foundry .foundry-way h4{margin:0 0 .5rem;font-size:1.3rem;line-height:1.25;color:var(--text)}
+.page-foundry .foundry-way p:not(.eyebrow){margin:0 0 .8rem;color:#c5cada}
+.page-foundry .foundry-way .text-link{color:#8cd7e5;border-bottom:1px solid rgba(95,192,214,.45)}
+.page-foundry .foundry-cta{margin-top:1.1rem}
+.page-foundry .foundry-availability{max-width:46ch;margin:1.8rem 0 0;padding-left:1rem;border-left:2px solid var(--ion);color:#f4e9dc}
+.page-foundry .foundry-figure{margin:0;display:flex;flex-direction:column;min-width:0}
+.page-foundry .foundry-figure img{flex:1 1 auto;min-height:20rem}
+.page-foundry .foundry-figure figcaption{padding:.65rem 1rem;font-family:var(--font-mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:#131827;border-top:1px solid rgba(141,163,200,.18)}
+.page-foundry .foundry-more{padding-block:clamp(1.5rem,3vw,2.5rem) clamp(3.5rem,8vw,6.5rem)}
+.page-foundry .foundry-more h2{margin:0 0 .6rem;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;color:var(--text)}
+.page-foundry .foundry-more p{margin:0;max-width:46ch;color:#c5cada}
+@media(max-width:720px){
+  .page-foundry .foundry-ways{grid-template-columns:minmax(0,1fr)}
+  .page-foundry .foundry-figure{order:-1}
+  .page-foundry .foundry-figure img{aspect-ratio:3/2;height:auto;min-height:0;flex:none}
+}
+/* Carte « The Foundry » de l'accueil : toute la carte est cliquable */
+.future-direction-card.is-link{position:relative;transition:border-color .2s ease,background-color .2s ease}
+.future-direction-card.is-link h2 a:after{content:'';position:absolute;inset:0;border-radius:10px}
+.future-direction-card.is-link h2 a:focus-visible{outline:none}
+.future-direction-card.is-link:focus-within{outline:2px solid var(--ion);outline-offset:4px}
+.future-direction-card.is-link:hover{border-color:rgba(95,192,214,.5);border-top-color:var(--ion)}
+.future-direction-card.is-link h2 a{border-bottom:1px solid rgba(95,192,214,.45)}
+@media(prefers-reduced-motion:reduce){.future-direction-card.is-link{transition:none}}
