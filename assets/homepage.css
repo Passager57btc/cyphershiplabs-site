@@ -13,13 +13,13 @@
 .hero .eyebrow{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:1.2px;white-space:nowrap}
 h1{font-size:clamp(52px,5.1vw,74px);margin:0 0 30px;max-width:11ch}
 .hero h1{max-width:16ch}
-.hero h1 .hero-agentic{color:var(--ion)}
+.hero h1 .hero-agentic{color:var(--accent)}
 .hero-intro{font-family:var(--font-display);font-size:23px;line-height:1.45;margin:0 0 15px;max-width:35ch}
 .hero-detail{font-size:16px;color:var(--muted);line-height:1.75;max-width:47ch;margin:0 0 30px}
 .actions{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 .hero-bottom{border-top:1px solid var(--line);padding-block:21px;display:flex;align-items:center;justify-content:space-between;font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:1.6px;color:var(--quiet)}
 .hero-bottom a{color:var(--muted)}
-.hero-bottom a span{color:var(--ion);padding-left:10px}
+.hero-bottom a span{color:var(--accent);padding-left:10px}
 .studio{padding-top:0}
 .studio-panel{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;padding:65px;background:linear-gradient(110deg,rgba(18,29,44,.93),rgba(13,18,31,.85));border:1px solid var(--line);border-radius:12px}
 .studio h2{font-size:43px;line-height:1.12}
@@ -40,14 +40,14 @@ h1{font-size:clamp(52px,5.1vw,74px);margin:0 0 30px;max-width:11ch}
 .crew.observatory-team .crew-toolbar{justify-content:flex-end}
 .crew-controls{display:flex;gap:10px;margin-top:23px}
 .crew-controls button{width:43px;height:43px;border:1px solid var(--line);border-radius:50%;color:var(--text);background:rgba(13,20,33,.7);line-height:1}
-.crew-controls button:hover{border-color:var(--ion);color:var(--ion)}
+.crew-controls button:hover{border-color:var(--accent);color:var(--accent)}
 .crew-context{font-size:13px;color:var(--quiet);margin:-17px 0 22px}
 .crew-rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:none;scrollbar-width:thin;scrollbar-color:#364F61 transparent;list-style:none;margin:0;padding:0 0 22px;overscroll-behavior-x:contain}
 .crew-card{flex:0 0 220px;scroll-snap-align:start;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:rgba(10,16,28,.9)}
 .crew-card img{width:100%;height:200px;object-fit:cover;object-position:center 25%;border-bottom:1px solid var(--line)}
 .crew-copy{padding:18px}
 .crew-card h3{font-size:26px;margin:0 0 5px}
-.crew-role{color:var(--ion)!important;font-family:var(--font-mono);font-size:10px!important;letter-spacing:.2px;line-height:1.5!important;min-height:30px;margin-bottom:9px!important}
+.crew-role{color:var(--accent)!important;font-family:var(--font-mono);font-size:10px!important;letter-spacing:.2px;line-height:1.5!important;min-height:30px;margin-bottom:9px!important}
 .crew-card p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}
 .crew-footer{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-top:22px}
 .crew-footer p{color:var(--quiet);font-size:14px;line-height:1.65;margin:0}
@@ -152,7 +152,7 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .blueprint-copy>p:not(.eyebrow){max-width:42ch;font-size:17px;line-height:1.75;color:var(--muted)}
 .blueprint-copy .blueprint-status{display:block;font-family:var(--font-mono);font-size:12px;line-height:1.6;margin:25px 0}
 .blueprint-copy .blueprint-language{font-size:13px;color:var(--quiet);margin:14px 0 0}
-.blueprint-outline{align-self:center;padding:28px;border:1px solid rgba(95,192,214,.22);border-radius:7px;background:linear-gradient(rgba(95,192,214,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(95,192,214,.035) 1px,transparent 1px),rgba(7,15,26,.8);background-size:24px 24px}
+.blueprint-outline{align-self:center;padding:28px;border:1px solid rgba(227,177,104,.22);border-radius:7px;background:linear-gradient(rgba(227,177,104,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(227,177,104,.035) 1px,transparent 1px),rgba(7,15,26,.8);background-size:24px 24px}
 .blueprint-outline>.eyebrow{font-size:10px;margin-bottom:20px}
 .blueprint-outline ol{list-style:none;margin:0;padding:0}
 .blueprint-outline li{display:flex;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}
@@ -170,8 +170,8 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .blueprint-next h3{font-size:32px;line-height:1.15;margin:0 0 20px}
 .blueprint-next h3 em{color:var(--flare)}
 .blueprint-next>p:not(.eyebrow){font-size:17px;color:var(--muted);line-height:1.75;max-width:45ch}
-.blueprint-next .blueprint-next-link{display:inline-block;margin-top:14px;padding:6px 0;color:var(--ion,#5FC0D6);font-size:16px;text-decoration:underline;text-underline-offset:4px}
-.blueprint-next .blueprint-next-link:focus-visible{outline:2px solid var(--ion,#5FC0D6);outline-offset:3px}
+.blueprint-next .blueprint-next-link{display:inline-block;margin-top:14px;padding:6px 0;color:var(--accent);font-size:16px;text-decoration:underline;text-underline-offset:4px}
+.blueprint-next .blueprint-next-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .blueprint-next .blueprint-next-status{font-family:var(--font-mono);font-size:12px;color:var(--quiet);margin:25px 0 0}
 @media(min-width:801px) and (max-width:1050px){.blueprint-next{padding:26px 18px}.blueprint-next h3{font-size:29px}}
 @media(max-width:800px){.blueprint-next-grid{grid-template-columns:1fr}.blueprint-next{padding:32px}.blueprint-next>p:not(.eyebrow){font-size:18px}.blueprint-next .blueprint-next-status{font-size:13px}}
@@ -179,8 +179,8 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 
 .future-directions{padding-top:0;padding-bottom:115px}
 .future-directions-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.future-direction-card{min-width:0;padding:36px 24px;border:1px solid var(--line);border-top:2px solid rgba(95,192,214,.25);border-radius:10px;background:rgba(10,16,28,.94)}
-.future-direction-card .future-direction-status{display:inline-block;font-family:var(--font-mono);font-size:13px;line-height:1.5;letter-spacing:.02em;color:var(--text);padding:5px 9px;margin:0 0 18px;border:1px solid rgba(95,192,214,.2);border-radius:5px;background:rgba(95,192,214,.08)}
+.future-direction-card{min-width:0;padding:36px 24px;border:1px solid var(--line);border-top:2px solid rgba(227,177,104,.25);border-radius:10px;background:rgba(10,16,28,.94)}
+.future-direction-card .future-direction-status{display:inline-block;font-family:var(--font-mono);font-size:13px;line-height:1.5;letter-spacing:.02em;color:var(--text);padding:5px 9px;margin:0 0 18px;border:1px solid rgba(227,177,104,.2);border-radius:5px;background:rgba(227,177,104,.08)}
 .future-direction-card h2{font-size:32px;line-height:1.15;color:var(--text);margin:0 0 16px}
 .future-direction-card>p:last-child{max-width:45ch;font-size:17px;line-height:1.75;color:var(--muted);margin:0}
 @media(min-width:801px) and (max-width:1200px){.future-directions-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.future-direction-card{padding:30px 32px}}
@@ -202,10 +202,10 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 @media(max-width:800px){.observatory-team{padding-top:48px}}
 
 .blueprints-all{margin:32px 0 0}
-.blueprints-all .text-link{color:var(--ion,#5FC0D6);text-decoration:underline;text-underline-offset:4px}
+.blueprints-all .text-link{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 
 /* Phone scale follows the shared 16px reading size. */
-.studio-services .service-credit{font-size:13px;color:var(--ion);margin-top:10px}
+.studio-services .service-credit{font-size:13px;color:var(--accent);margin-top:10px}
 @media(max-width:430px){
 .hero h1{font-size:36px;line-height:1.12}
 .hero .hero-intro,.hero .hero-detail{font-size:16px;line-height:1.65}
@@ -233,11 +233,11 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .home-offer .section-heading>h2{grid-area:title;align-self:center;margin:0}
 .home-offer .section-heading>.section-intro{grid-area:intro;align-self:center;width:100%;max-width:42ch;margin:0}
 /* Text links remain identifiable without decorative diagonal arrows. */
-.home-offer .text-link,.home-offer .blueprint-next-link,.home-offer .card-link{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:rgba(95,192,214,.42);text-underline-offset:5px;text-decoration-skip-ink:auto;transition:color .18s,text-decoration-color .18s}
+.home-offer .text-link,.home-offer .blueprint-next-link,.home-offer .card-link{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:rgba(227,177,104,.42);text-underline-offset:5px;text-decoration-skip-ink:auto;transition:color .18s,text-decoration-color .18s}
 .home-offer .text-link:is(:hover,:focus-visible),.home-offer .blueprint-next-link:is(:hover,:focus-visible),
-.home-offer .product-card:is(:hover,:focus-visible) .card-link{color:var(--ion);text-decoration-color:currentColor}
+.home-offer .product-card:is(:hover,:focus-visible) .card-link{color:var(--accent);text-decoration-color:currentColor}
 .home-offer .button.primary:focus-visible{background:#87D3E3}
-.home-offer .button.secondary:focus-visible,.home-offer .nav-contact:focus-visible{background:rgba(95,192,214,.1);border-color:var(--ion)}
+.home-offer .button.secondary:focus-visible,.home-offer .nav-contact:focus-visible{background:rgba(227,177,104,.1);border-color:var(--accent)}
 @media(max-width:1100px){.home-offer .section-heading{column-gap:40px}}
 @media(max-width:800px){
 .home-offer .section-heading{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "title" "intro";row-gap:24px;column-gap:0}

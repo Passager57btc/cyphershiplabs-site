@@ -3,11 +3,11 @@
 .terms-layout { display:grid; grid-template-columns:220px minmax(0,760px); gap:70px; align-items:start; padding-block:30px 100px; }
 .terms-toc { position:sticky; top:32px; display:grid; gap:4px; padding-top:4px; }
 .terms-toc a { display:flex; gap:14px; padding:10px 0; color:var(--muted); font-size:14px; line-height:1.55; text-decoration:none; }
-.terms-toc a:hover { color:var(--ion); }
-.terms-toc span { flex-shrink:0; white-space:nowrap; color:var(--ion); font:12px/1.8 var(--font-mono); }
+.terms-toc a:hover { color:var(--accent); }
+.terms-toc span { flex-shrink:0; white-space:nowrap; color:var(--accent); font:12px/1.8 var(--font-mono); }
 .terms-section { display:grid; grid-template-columns:28px minmax(0,1fr); gap:22px; padding:38px 0; border-top:1px solid var(--line); scroll-margin-top:32px; }
 .terms-section:first-child { padding-top:0; border-top:0; }
-.terms-number { padding-top:8px; font:12px/1.6 var(--font-mono); color:var(--ion); }
+.terms-number { padding-top:8px; font:12px/1.6 var(--font-mono); color:var(--accent); }
 .page-terms .terms-copy h2 { font-size:32px; line-height:1.2; margin:0 0 24px; }
 .terms-copy p { margin:0 0 20px; color:var(--muted); line-height:1.85; }
 .terms-copy :is(p,ul):last-child { margin-bottom:0; }

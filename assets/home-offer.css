@@ -4,12 +4,12 @@
 .home-offer .offer-hero h2{font-size:clamp(48px,4.7vw,70px);line-height:1.07;max-width:none;letter-spacing:-.045em;margin-bottom:30px}
 .home-offer .offer-hero .hero-intro{font-size:21px;line-height:1.6;max-width:37ch;color:var(--text);margin-bottom:17px}
 .home-offer .offer-hero .hero-detail{font-size:16px;max-width:43ch;line-height:1.8;margin-bottom:30px}
-.home-offer .offer-hero .eyebrow{color:var(--ion);margin-bottom:28px;font-size:12px;letter-spacing:1.8px}
+.home-offer .offer-hero .eyebrow{color:var(--accent);margin-bottom:28px;font-size:12px;letter-spacing:1.8px}
 .home-offer .offer-hero .button{gap:32px}
-.offer-range{align-self:center;border:1px solid rgba(95,192,214,.25);border-radius:12px;background:linear-gradient(130deg,rgba(23,38,53,.86),rgba(9,15,27,.94));box-shadow:0 30px 80px #0003;padding:26px 26px 20px;position:relative}
-.offer-range:before{content:'';position:absolute;left:26px;right:26px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--ion),transparent);opacity:.7}
+.offer-range{align-self:center;border:1px solid rgba(227,177,104,.25);border-radius:12px;background:linear-gradient(130deg,rgba(23,38,53,.86),rgba(9,15,27,.94));box-shadow:0 30px 80px #0003;padding:26px 26px 20px;position:relative}
+.offer-range:before{content:'';position:absolute;left:26px;right:26px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.7}
 .range-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--quiet);font:10px/1.5 var(--font-mono);letter-spacing:1.2px;padding-bottom:24px}
-.range-heading span:first-child{color:var(--ion)}
+.range-heading span:first-child{color:var(--accent)}
 .offer-range ol{list-style:none;margin:0;padding:0}
 .range-item{display:grid;grid-template-columns:24px 1fr;gap:2px 12px;padding:17px 0;border-top:1px solid var(--line);position:relative}
 .range-code{grid-row:span 2;font:10px/1.6 var(--font-mono);color:var(--quiet);padding-top:4px}
@@ -25,22 +25,22 @@
 .home-grimoire .signal{background:var(--flare);box-shadow:none}
 .home-offer .home-grimoire h3{font-size:46px;margin-bottom:20px}
 .home-grimoire .blueprint-copy>p:not(.eyebrow){max-width:43ch}
-.home-grimoire .blueprint-copy .home-grimoire-facts{color:var(--ion);font:12px/1.7 var(--font-mono);margin:24px 0}
+.home-grimoire .blueprint-copy .home-grimoire-facts{color:var(--accent);font:12px/1.7 var(--font-mono);margin:24px 0}
 .home-grimoire .blueprint-copy .blueprint-language{font-size:12px;margin-top:8px}
 .home-grimoire .home-guide-details{font-size:13px;margin-top:20px;color:var(--muted)}
 .home-book-wrap{display:grid;place-items:center;min-width:0;padding:10px 20px}
 /* The same cover design as the existing Grimoire product page. */
-.home-book{position:relative;width:min(100%,260px);aspect-ratio:.77;display:flex;flex-direction:column;padding:27px 25px 22px;border:1px solid #e3b16866;border-radius:4px 14px 14px 4px;background:radial-gradient(ellipse at 90% 10%,#5fc0d61a,transparent 65%),linear-gradient(115deg,#122130,#101923 60%,#0a111b);box-shadow:-7px 4px 0 #15222e,-8px 4px 0 #e3b16859,0 24px 55px #0006;transform:rotate(-5deg);overflow:hidden}
+.home-book{position:relative;width:min(100%,260px);aspect-ratio:.77;display:flex;flex-direction:column;padding:27px 25px 22px;border:1px solid #e3b16866;border-radius:4px 14px 14px 4px;background:radial-gradient(ellipse at 90% 10%,#e3b1681a,transparent 65%),linear-gradient(115deg,#122130,#101923 60%,#0a111b);box-shadow:-7px 4px 0 #15222e,-8px 4px 0 #e3b16859,0 24px 55px #0006;transform:rotate(-5deg);overflow:hidden}
 .home-book:before{content:'';position:absolute;inset:0 auto 0 6px;width:1px;background:linear-gradient(transparent,#e3b16855,transparent)}
-.home-book .book-series{color:var(--ion);font:9px/1.6 var(--font-mono);letter-spacing:.12em}
+.home-book .book-series{color:var(--accent);font:9px/1.6 var(--font-mono);letter-spacing:.12em}
 .home-book .book-title{position:relative;color:var(--text);font:500 34px/1.1 var(--font-display);letter-spacing:-.045em;margin-top:27px}
 .home-book .book-title>span{position:absolute;top:0;right:0;color:var(--flare);font-size:26px}
 .home-book .book-method{margin-top:13px;color:var(--muted);font:8px/1.8 var(--font-mono);letter-spacing:.09em}
 .home-book .book-orbit{position:relative;width:100%;height:85px;margin:auto 0;display:flex;align-items:center;justify-content:space-evenly}
-.home-book .book-orbit i,.home-book .book-orbit b{position:absolute;width:72%;height:70%;border:1px solid #5fc0d62d;border-radius:50%;transform:rotate(-25deg)}
+.home-book .book-orbit i,.home-book .book-orbit b{position:absolute;width:72%;height:70%;border:1px solid #e3b1682d;border-radius:50%;transform:rotate(-25deg)}
 .home-book .book-orbit b{transform:rotate(25deg);border-color:#e3b1682d}
 .home-book .book-orbit span{position:relative;display:grid;place-items:center;width:30px;height:30px;color:var(--flare);border:1px solid #e3b16888;background:#111e2a;border-radius:50%;font:10px var(--font-mono)}
-.home-book .book-orbit span:last-child{color:var(--ion);border-color:#5fc0d688}
+.home-book .book-orbit span:last-child{color:var(--accent);border-color:#e3b16888}
 .home-book .book-footer{color:var(--quiet);font:8px/1.9 var(--font-mono);letter-spacing:.08em}
 @media(max-width:1100px){.home-offer .offer-hero .hero-grid{gap:45px;grid-template-columns:1.1fr .9fr}.home-offer .offer-hero h2{font-size:52px}.home-offer .home-grimoire{padding:40px;gap:40px}.offer-range{padding-inline:22px}.range-name{font-size:21px}}
 @media(max-width:800px){.home-offer .offer-hero .hero-grid{grid-template-columns:1fr;gap:44px;padding-block:46px;min-height:0}.home-offer .offer-hero .hero-copy{max-width:620px}.home-offer .offer-hero h2{font-size:clamp(40px,7.8vw,58px);margin-bottom:25px}.home-offer .offer-hero .hero-intro{font-size:20px;max-width:42ch}.home-offer .offer-hero .hero-detail{font-size:17px;max-width:44ch}.offer-range{width:100%;max-width:620px}.range-item{grid-template-columns:24px 1fr auto;align-items:center;gap:12px;padding-block:17px}.range-code{grid-row:auto;padding-top:0}.range-state{margin-top:0;font-size:10px}.range-name{font-size:23px}.range-caption{margin-top:20px}.range-heading{padding-bottom:20px}.home-offer #blueprints{padding-block:55px}.home-offer .home-grimoire{grid-template-columns:1fr;padding:34px;gap:32px}.home-offer .home-grimoire h3{font-size:40px}.home-book-wrap{padding:16px 20px 10px}.home-book{max-width:230px}.home-grimoire .blueprint-copy .blueprint-language{font-size:13px}.home-grimoire .home-guide-details{font-size:16px}}
