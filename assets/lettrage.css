@@ -18,6 +18,4 @@
 .gaspard-copy h1.mark-title{margin:0 0 1.1rem}
 .gaspard-copy h1.mark-title .mark-svg{height:.66em}
 .gaspard-plans--two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.gaspard-plans .plan-note{display:block;margin-top:.45rem;color:var(--flare,#E3B168);font-size:.92em}
-.gaspard-plans .plan-signature dt:after{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--flare,#E3B168);margin-left:.5rem;vertical-align:middle}
 @media(max-width:720px){.gaspard-plans--two{grid-template-columns:minmax(0,1fr)}}
