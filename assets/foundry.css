@@ -39,3 +39,5 @@
 .future-direction-card.is-link:hover{border-color:rgba(95,192,214,.5);border-top-color:var(--ion)}
 .future-direction-card.is-link h2 a{border-bottom:1px solid rgba(95,192,214,.45)}
 @media(prefers-reduced-motion:reduce){.future-direction-card.is-link{transition:none}}
+
+.page-foundry .foundry-features-intro{margin:1.2rem 0 .3rem;font-family:var(--font-mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
