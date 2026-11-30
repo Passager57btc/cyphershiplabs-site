@@ -1,0 +1,15 @@
+/* Page The Studio — 30 nov. 2026. Reprend la mise en page de la Foundry ; aucune nouvelle couleur. */
+.page-studio .foundry-panel .gaspard-copy h2{margin:0 0 1rem;line-height:1.1;color:var(--text)}
+.page-studio .studio-poster{position:relative;display:flex;flex:1 1 auto;min-height:20rem;overflow:hidden}
+.page-studio .studio-poster{background:#000;align-items:center}
+.page-studio .studio-poster img{width:100%;height:auto;min-height:0 !important;flex:none !important;object-fit:contain}
+.page-studio .studio-play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;border:2px solid var(--ion);background:rgba(10,14,24,.55);transition:transform .2s ease,background-color .2s ease}
+.page-studio .studio-play:after{content:'';position:absolute;left:29px;top:22px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent var(--ion)}
+.page-studio .studio-poster:hover .studio-play,.page-studio .studio-poster:focus-visible .studio-play{transform:scale(1.08);background:rgba(10,14,24,.8)}
+.page-studio .studio-poster:focus-visible{outline:2px solid var(--ion);outline-offset:3px}
+.page-studio .foundry-ways{grid-template-columns:repeat(2,minmax(0,1fr))}
+.page-studio .studio-cta-line{margin:1.6rem 0 0 !important;color:var(--text) !important}
+.page-studio .studio-shipyard{margin:2rem 0 0 !important;font-size:.95rem}
+.page-studio .studio-shipyard .text-link{color:var(--ion);border-bottom:1px solid rgba(95,192,214,.45)}
+@media(max-width:720px){.page-studio .studio-poster{min-height:0;aspect-ratio:16/9;flex:none}}
+@media(prefers-reduced-motion:reduce){.page-studio .studio-play{transition:none}}
