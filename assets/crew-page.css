@@ -34,3 +34,7 @@
   .page-crew .crew-copy { padding: 12px; }
   .page-crew .crew-card p { font-size: 14px; }
 }
+
+/* En-tête standard des pages (comme Studio, Foundry) puis la grille, sans double espace (David, 2 déc.) */
+.page-crew main > .kit-hero + .crew { padding-top: 0; border-top: 0; }
+.page-crew .observatory-team .section-heading { align-items: end; }
