@@ -255,3 +255,5 @@ h2{font-size:28px;line-height:1.18}
 main :is(h1,h2,h3,h4) :is(em,.h1-ion){color:inherit !important}
 main :is(.eyebrow,.fleet-code,.future-direction-status,.blueprint-next-status,.bp-status,.foundry-ways-title,.range-heading span:first-child){color:var(--flare) !important}
 main :is(a.text-link,p a:not(.button),li a:not(.button)){color:var(--ion) !important}
+/* Règle des boutons (David, 2 déc.) : plein = fond turquoise, texte foncé ; transparent = texte et bord turquoise, partout */
+a.button.secondary,a.button.secondary:visited,button.button.secondary{color:var(--ion)}
