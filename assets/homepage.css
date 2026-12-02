@@ -245,3 +245,12 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 
 /* Alignement optique (David, 30 nov.) : le jambage du B de « Building » commence ~5 px après le bord ; on le ramène sous « Systems & Automation Lab ». */
 #hero-title{margin-left:-.068em}
+
+/* The home preview shows every featured portrait without controls when all four fit. */
+.crew-more{margin:18px 0 0}
+#equipage .crew-role{color:var(--flare)!important}
+@media(min-width:1050px){
+  #equipage .crew-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  #equipage .crew-controls{display:none}
+}
+.crew-more .button.secondary,.blueprints-all .button.secondary{color:var(--ion)}
