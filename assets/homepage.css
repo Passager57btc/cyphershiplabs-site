@@ -177,11 +177,15 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 @media(max-width:800px){.blueprint-next-grid{grid-template-columns:1fr}.blueprint-next{padding:32px}.blueprint-next>p:not(.eyebrow){font-size:18px}.blueprint-next .blueprint-next-status{font-size:13px}}
 @media(max-width:430px){.blueprint-next{padding:25px 22px}.blueprint-next h3{font-size:30px}}
 
-.future-directions{padding-top:0;padding-bottom:clamp(40px,6vw,80px)}
-.future-direction-line{display:flex;align-items:baseline;justify-content:center;gap:14px;padding-top:16px;border-top:1px solid var(--line)}
-.future-direction-line h2{margin:0;font-size:17px;line-height:1.4}
-.future-direction-status{margin:0;font-family:var(--font-mono);font-size:12px;line-height:1.5}
-@media(max-width:800px){.blueprints{padding-bottom:36px}}
+.future-directions{padding-top:0;padding-bottom:115px}
+.future-directions-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.future-direction-card{min-width:0;padding:36px 24px;border:1px solid var(--line);border-top:2px solid rgba(95,192,214,.25);border-radius:10px;background:rgba(10,16,28,.94)}
+.future-direction-card .future-direction-status{display:inline-block;font-family:var(--font-mono);font-size:13px;line-height:1.5;letter-spacing:.02em;color:var(--text);padding:5px 9px;margin:0 0 18px;border:1px solid rgba(95,192,214,.2);border-radius:5px;background:rgba(95,192,214,.08)}
+.future-direction-card h2{font-size:32px;line-height:1.15;color:var(--text);margin:0 0 16px}
+.future-direction-card>p:last-child{max-width:45ch;font-size:17px;line-height:1.75;color:var(--muted);margin:0}
+@media(min-width:801px) and (max-width:1200px){.future-directions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.future-direction-card{padding:30px 32px}}
+@media(max-width:800px){.blueprints{padding-bottom:36px}.future-directions{padding-bottom:75px}.future-directions-grid{grid-template-columns:1fr;gap:18px}.future-direction-card{padding:32px}.future-direction-card .future-direction-status{font-size:14px}.future-direction-card>p:last-child{font-size:18px}}
+@media(max-width:430px){.future-direction-card{padding:25px 22px}.future-direction-card h2{font-size:30px}}
 
 .blueprint-status .signal{margin-right:9px;vertical-align:middle}
 /* Mobile readability for the hero strip and eyebrows (audit 2026-10-10): the
@@ -211,7 +215,9 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .studio-services>div{padding-block:20px}
 .studio-services>div:first-child{padding-top:0}
 .studio-services>div:last-child{padding-bottom:0}
-.blueprint-copy>p:not(.eyebrow),.blueprint-next>p:not(.eyebrow){font-size:16px;line-height:1.65}
+.blueprint-copy>p:not(.eyebrow),.blueprint-next>p:not(.eyebrow),.future-direction-card>p:last-child{font-size:16px;line-height:1.65}
+.future-direction-card h2{font-size:24px;line-height:1.2}
+.future-direction-card .future-direction-status{font-size:12px}
 .crew-card h3{font-size:24px}
 .crew-context{font-size:14px}
 .crew-card .crew-role{font-size:13px!important}
@@ -260,3 +266,7 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 @media(max-width:800px){.studio-grid{grid-template-columns:1fr;gap:40px}.studio-grid .studio-services{padding:22px}}
 /* Bouton du Shipyard : texte turquoise sur fond transparent, comme les autres boutons secondaires (David, 2 déc.) */
 .home-offer .studio .button.secondary{color:var(--ion)}
+/* Une seule direction en cours (The Bulwark) : la carte prend toute la largeur (2 déc.) */
+.future-directions-grid{grid-template-columns:1fr}
+/* The Bulwark : carte à sa taille d'avant (une demi-largeur), centrée (David, 2 déc.) */
+.future-directions-grid .future-direction-card{width:100%;max-width:621px;justify-self:center}
