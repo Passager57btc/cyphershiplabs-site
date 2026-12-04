@@ -81,3 +81,70 @@
 .range-item{transition:border-color .2s}
 .range-item:not(.is-available):hover{border-color:rgba(255,255,255,.45)}
 .range-item.is-available:hover{border-color:#e3b168bb}
+
+/* The Fleet on the homepage */
+.home-offer .gaspard-copy h2.mark-title:has(+ .home-fleet-role) {
+  margin-bottom: .52rem;
+}
+.home-fleet-role {
+  margin: 0 0 1rem;
+  color: var(--ion);
+  font-size: .95rem;
+  font-weight: 600;
+}
+.home-rachel {
+  display: grid;
+  grid-template-columns: clamp(6rem, 13vw, 10rem) minmax(0, 1fr) auto;
+  grid-template-areas: "portrait identity action" "portrait description action";
+  gap: .6rem clamp(1rem, 2.8vw, 2.25rem);
+  align-items: center;
+  margin-top: clamp(2rem, 4vw, 3rem);
+  padding: clamp(.9rem, 2vw, 1.35rem);
+  padding-right: clamp(1rem, 3vw, 2.2rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #131827;
+}
+.home-rachel-portrait {
+  grid-area: portrait;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: .65rem;
+  object-fit: cover;
+}
+.home-rachel-identity {
+  grid-area: identity;
+  align-self: end;
+  min-width: 0;
+}
+.home-rachel-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .8rem;
+  margin: 0 0 .7rem;
+  color: var(--muted);
+  font: .74rem/1.45 var(--font-mono);
+}
+.home-rachel .mark-title {
+  margin: 0 0 .32rem;
+  font-size: clamp(1.85rem, 3vw, 2.55rem);
+}
+.home-rachel .home-fleet-role { margin: 0; }
+.home-rachel-description {
+  grid-area: description;
+  align-self: start;
+  max-width: 49ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: .97rem;
+}
+.home-rachel-link { grid-area: action; justify-self: start; }
+@media (max-width: 760px) {
+  .home-rachel {
+    grid-template-columns: clamp(5rem, 24vw, 8rem) minmax(0, 1fr);
+    grid-template-areas: "portrait identity" "description description" "action action";
+    gap: .85rem 1rem;
+    padding: 1rem;
+  }
+}
