@@ -79,3 +79,11 @@
   .fleet-rail img { width: 52px; height: 52px; }
   .rachel-figure { aspect-ratio: 1; }
 }
+
+.gaspard-copy h2.mark-title:has(+ .fleet-role) { margin-bottom: .52rem; }
+.gaspard-copy .fleet-role {
+  margin: 0 0 1.25rem;
+  color: var(--ion);
+  font-size: .95rem;
+  font-weight: 600;
+}
