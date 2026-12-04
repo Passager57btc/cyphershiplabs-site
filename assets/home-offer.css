@@ -86,6 +86,7 @@
 .home-offer .gaspard-copy h2.mark-title:has(+ .home-fleet-role) {
   margin-bottom: .52rem;
 }
+.gaspard-copy > .home-fleet-role,
 .home-fleet-role {
   margin: 0 0 1rem;
   color: var(--ion);

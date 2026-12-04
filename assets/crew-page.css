@@ -39,8 +39,15 @@
 .page-crew main > .kit-hero + .crew { padding-top: 0; border-top: 0; }
 .page-crew .observatory-team .section-heading { align-items: end; }
 /* Petit titre de l'Observatoire à la même taille que « The Crew » en haut de page (David, 2 déc.) */
-.page-crew .observatory-team .eyebrow { font-size: 11px; letter-spacing: 1.2px; }
-@media (max-width: 480px) { .page-crew .observatory-team .eyebrow { font-size: 12px; letter-spacing: 1px; } }
+.page-crew :is(.observatory-team, .fleet-team) .eyebrow { font-size: 11px; line-height: 1.5; letter-spacing: 1.2px; }
+@media (max-width: 480px) { .page-crew :is(.observatory-team, .fleet-team) .eyebrow { font-size: 12px; letter-spacing: 1px; } }
 /* Observatoire : même disposition que le haut de page, titre puis texte en dessous (David, 2 déc.) */
-.page-crew .observatory-team .section-heading { display: block; max-width: 760px; }
-.page-crew .observatory-team .section-heading .section-intro { margin-top: 22px; max-width: 62ch; }
+.page-crew :is(.observatory-team, .fleet-team) .section-heading { display: block; max-width: 760px; }
+.page-crew :is(.observatory-team, .fleet-team) .section-heading .section-intro { margin-top: 22px; max-width: 62ch; }
+
+.page-crew .fleet-team-link {
+  display: block;
+  height: 100%;
+}
+.page-crew .fleet-team-link h3 { color: var(--text); }
+.page-crew .fleet-team-link:focus-visible { outline-offset: -3px; }
