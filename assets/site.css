@@ -250,3 +250,17 @@ a.button.secondary,a.button.secondary:visited,button.button.secondary{color:var(
 @media(max-width:800px){:root{--section-y:64px}}
 /* Boutons d'action en pleine largeur sur téléphone (audit DA C2) */
 @media(max-width:600px){main .button{width:100%}}
+
+/* Pied de page : une seule ligne légale de 12 px (audit DA C3) ; téléphone : liens en grille 2 colonnes, devise 14 px (A27) */
+.footer-rights{margin-top:0;padding-top:25px;border-top:1px solid var(--line)}
+@media(max-width:800px){
+.footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:0 40px;width:100%}
+.footer-main p{font-size:var(--fs-note)}
+}
+/* Mouvement réduit : plus d'animation du tout (audit DA C7) */
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}
+.button:hover,.product-card:hover{transform:none}
+}
+/* Fleet mobile : l'étiquette dans la vignette Pyxis ne tient pas sur une ligne, on la retire (audit DA A25) */
+@media(max-width:560px){.gaspard-gear-label,.fleet-card-gear > span{display:none}}

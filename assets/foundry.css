@@ -45,3 +45,4 @@
 .page-foundry .foundry-availability{margin-top:48px}
 .page-foundry .foundry-cta{margin-top:32px}
 @media(max-width:720px){.page-foundry .foundry-figure{min-height:0}.page-foundry .foundry-figure img{position:static;aspect-ratio:3/2;height:auto}.page-foundry .foundry-figure .portrait-badge{position:absolute}}
+.home-foundry-panel{grid-template-columns:minmax(0,1fr)}
