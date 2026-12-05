@@ -83,6 +83,7 @@
   gap: clamp(24px, 5vw, 64px);
 }
 .page-crew .ark-gear-figure {
+  position: relative;
   margin: 0;
   overflow: hidden;
   background: var(--surface);
@@ -90,11 +91,7 @@
   border-radius: 8px;
 }
 .page-crew .ark-gear-figure img { display: block; width: 100%; height: auto; }
-.page-crew .ark-gear-figure figcaption {
-  padding: 12px 16px;
-  color: var(--flare);
-  font: var(--fs-label)/1.4 var(--font-mono);
-}
+.page-crew .ark-gear-status { margin: 0 0 24px; }
 @media (max-width: 650px) {
   .page-crew .ark-gears-grid { grid-template-columns: minmax(0, 1fr); }
 }

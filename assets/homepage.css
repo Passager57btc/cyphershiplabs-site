@@ -7,12 +7,12 @@
 .twinkles i:nth-child(5){top:5%;left:68%;animation-delay:-8s}
 .twinkles i:nth-child(6){top:94%;left:51%;animation-delay:-4s}
 @keyframes twinkle{0%,100%{opacity:.2}50%{opacity:.8}}
-.hero{position:relative;overflow:hidden}
+:where(.home-offer) .hero{position:relative;overflow:hidden}
 .hero-grid{display:flex;align-items:center;padding-block:var(--section-y);min-height:720px}
 .hero-copy{position:relative;z-index:2;width:100%;max-width:660px}
-.hero .eyebrow{display:flex;align-items:center;gap:12px;font-size:var(--fs-label);letter-spacing:1.2px;white-space:nowrap}
-h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:18ch;text-wrap:balance}
-.hero h1 .hero-agentic{color:var(--ion)}
+:where(.home-offer) .hero .eyebrow{display:flex;align-items:center;gap:12px;font-size:var(--fs-label);letter-spacing:1.2px;white-space:nowrap}
+:where(.home-offer) h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:18ch;text-wrap:balance}
+:where(.home-offer) .hero h1 .hero-agentic{color:var(--ion)}
 .hero-intro{font-family:var(--font-display);font-size:var(--fs-h3);line-height:1.45;margin:0 0 15px;max-width:35ch}
 .hero-detail{font-size:var(--fs-ui);color:var(--muted);line-height:1.75;max-width:47ch;margin:0 0 30px}
 .actions{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
@@ -62,7 +62,7 @@ h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:18ch;text-wrap:balance}
 }
 @media(max-width:1100px){
 .hero-grid{padding-top:70px;min-height:720px}
-.hero .eyebrow{letter-spacing:.8px}
+:where(.home-offer) .hero .eyebrow{letter-spacing:.8px}
 .hero-detail{max-width:39ch}
 .actions{gap:20px}
 .shipyard-panel{gap:45px;padding:45px}
@@ -70,8 +70,8 @@ h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:18ch;text-wrap:balance}
 @media(max-width:800px){
 .hero-grid{padding-top:52px;padding-bottom:44px;min-height:0}
 .hero-copy{max-width:580px}
-.hero .eyebrow{letter-spacing:1px;white-space:normal;line-height:1.7;max-width:34ch;gap:9px;margin-bottom:23px}
-h1{line-height:1.1;margin-bottom:25px}
+:where(.home-offer) .hero .eyebrow{letter-spacing:1px;white-space:normal;line-height:1.7;max-width:34ch;gap:9px;margin-bottom:23px}
+:where(.home-offer) h1{line-height:1.1;margin-bottom:25px}
 .hero-intro{line-height:1.5}
 .hero-detail{line-height:1.7;max-width:46ch;margin-bottom:27px}
 .hero-bottom{padding-block:18px;letter-spacing:1px}
@@ -98,9 +98,9 @@ h1{line-height:1.1;margin-bottom:25px}
 }
 @media(max-width:430px){
 .hero-grid{padding-top:40px}
-.hero h1{font-size:var(--fs-h1)}
+:where(.home-offer) .hero h1{font-size:var(--fs-h1)}
 .desktop-break{display:none}
-.hero .eyebrow{letter-spacing:.85px}
+:where(.home-offer) .hero .eyebrow{letter-spacing:.85px}
 .actions{gap:23px}
 .actions .primary{width:100%;justify-content:space-between}
 .actions .text-link{padding-block:1px}
@@ -118,14 +118,14 @@ h1{line-height:1.1;margin-bottom:25px}
 .crew-portrait img{display:block;width:100%;height:100%;object-fit:contain;object-position:center top;border-bottom:0}
 .crew-controls button{width:44px;height:44px}
 @media(max-width:360px){
-.hero h1{font-size:var(--fs-h1)}
-.hero .eyebrow{letter-spacing:.7px}
+:where(.home-offer) .hero h1{font-size:var(--fs-h1)}
+:where(.home-offer) .hero .eyebrow{letter-spacing:.7px}
 .hero-bottom{letter-spacing:.3px}
 }
 
 /* Mobile readability (<=480px). */
 @media(max-width:480px){
-.hero .eyebrow,.contact-panel .eyebrow{letter-spacing:.9px}
+:where(.home-offer) .hero .eyebrow,.contact-panel .eyebrow{letter-spacing:.9px}
 .hero-bottom{letter-spacing:.6px}
 }
 
@@ -168,7 +168,7 @@ h1{line-height:1.1;margin-bottom:25px}
    earlier 7-9px sizes were below legibility, and « Discover » was an 18px-tall
    tap target. Placed last so it wins over the 430px and 360px blocks above. */
 @media(max-width:480px){
-.hero .eyebrow{letter-spacing:1px}
+:where(.home-offer) .hero .eyebrow{letter-spacing:1px}
 .contact-panel .eyebrow{font-size:var(--fs-label)}
 .hero-bottom{letter-spacing:.8px;flex-wrap:wrap;gap:6px 18px}
 .hero-bottom a{display:inline-flex;align-items:center;min-height:44px}
@@ -182,8 +182,8 @@ h1{line-height:1.1;margin-bottom:25px}
 
 /* Phone scale follows the shared 16px reading size. */
 @media(max-width:430px){
-.hero h1{font-size:var(--fs-h1);line-height:1.12}
-.hero .hero-intro,.hero .hero-detail{font-size:var(--fs-ui);line-height:1.65}
+:where(.home-offer) .hero h1{font-size:var(--fs-h1);line-height:1.12}
+:where(.home-offer) .hero .hero-intro,.hero .hero-detail{font-size:var(--fs-ui);line-height:1.65}
 .hero-grid{padding-block:40px}
 .shipyard h2,.contact-panel h2{line-height:1.18}
 .shipyard-copy>p:not(.eyebrow),.shipyard-offer p,.contact-panel>p:not(.eyebrow),.crew-card p{line-height:1.65}
