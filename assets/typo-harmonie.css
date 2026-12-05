@@ -92,3 +92,8 @@ main .range-code { white-space: nowrap; }
 @media (max-width: 800px) {
   main .range-item { grid-template-columns: 56px minmax(0, 1fr) auto !important; }
 }
+
+/* Devise du pied de page centrée en mobile (David, 5 déc.) */
+@media (max-width: 800px) {
+  .site-footer .footer-main > p { align-self: stretch; text-align: center; }
+}
