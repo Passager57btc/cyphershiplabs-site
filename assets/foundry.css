@@ -40,9 +40,13 @@
 @media(max-width:720px){.home-foundry-panel .home-foundry-ways{border-left:0;border-top:1px solid rgba(141,163,200,.18)}}
 /* Image pleine hauteur de la carte, étiquette en haut à gauche comme sur la Fleet (audit DA A11) ; respiration avant le bouton (A12) */
 .page-foundry .foundry-figure{position:relative}
-.page-foundry .foundry-figure img{position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover}
+.page-foundry .foundry-figure{justify-content:center}
+.page-foundry .foundry-figure img{flex:none;width:100%;height:auto;min-height:0;aspect-ratio:16/9;object-fit:cover}
+.page-foundry .foundry-figure .foundry-identity{position:absolute;top:.75rem;left:.75rem;z-index:1}
 .page-foundry .foundry-figure .foundry-identity{padding:.4rem .55rem;background:rgba(7,9,17,.86)}
 .page-foundry .foundry-availability{margin-top:48px}
 .page-foundry .foundry-cta{margin-top:32px}
-@media(max-width:720px){.page-foundry .foundry-figure{min-height:0}.page-foundry .foundry-figure img{position:static;aspect-ratio:3/2;height:auto}.page-foundry .foundry-figure .portrait-badge{position:absolute}}
 .home-foundry-panel{grid-template-columns:minmax(0,1fr)}
+/* Image Pyxis à sa taille naturelle (sans effet zoom), centrée en hauteur, étiquette posée sur l'image (David, 5 déc.) */
+.page-foundry .foundry-panel{align-items:center}
+.page-foundry .foundry-panel>.foundry-figure{align-self:center;height:auto;aspect-ratio:auto}
