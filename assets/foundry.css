@@ -28,13 +28,6 @@
   .page-foundry .foundry-figure img{aspect-ratio:3/2;height:auto;min-height:0;flex:none}
 }
 /* Carte « The Foundry » de l'accueil : toute la carte est cliquable */
-.future-direction-card.is-link{position:relative;transition:border-color .2s ease,background-color .2s ease}
-.future-direction-card.is-link h2 a:after{content:'';position:absolute;inset:0;border-radius:10px}
-.future-direction-card.is-link h2 a:focus-visible{outline:none}
-.future-direction-card.is-link:focus-within{outline:2px solid var(--ion);outline-offset:4px}
-.future-direction-card.is-link:hover{border-color:rgba(95,192,214,.5);border-top-color:var(--ion)}
-.future-direction-card.is-link h2 a{border-bottom:1px solid rgba(95,192,214,.45)}
-@media(prefers-reduced-motion:reduce){.future-direction-card.is-link{transition:none}}
 
 .page-foundry .foundry-features-intro{margin:1.2rem 0 .3rem;font-family:var(--font-mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .h1-ion{color:var(--ion)}
