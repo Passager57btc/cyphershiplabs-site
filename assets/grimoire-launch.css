@@ -1,6 +1,6 @@
 /* The Grimoire: product-specific presentation; the shared site identity stays intact. */
 .page-grimoire .grimoire-hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:clamp(36px,6vw,100px)}
-.page-grimoire .grimoire-intro h1{max-width:15ch;font-size:var(--fs-h1)}
+
 .page-grimoire .grimoire-intro .sub{max-width:48ch}
 .page-grimoire .grimoire-facts{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:28px;color:var(--ion);font:var(--fs-label)/1.7 var(--font-mono)}
 .page-grimoire .grimoire-facts span{display:flex;align-items:center;gap:8px}
@@ -44,4 +44,4 @@
 .page-grimoire .grimoire-answer p{margin:18px 0 0;padding-left:20px}
 .page-grimoire .cta-band h2{max-width:23ch}
 @media(max-width:900px){.page-grimoire .grimoire-hero-grid{gap:20px;grid-template-columns:1.15fr .85fr}.page-grimoire .grimoire-edition{padding-inline:10px}.page-grimoire .grimoire-book{padding:26px 24px 20px}.page-grimoire .book-title{font-size:32px}.page-grimoire .grimoire-offer-layout{gap:34px}}
-@media(max-width:680px){.page-grimoire .grimoire-hero-grid,.page-grimoire .grimoire-offer-layout,.page-grimoire .grimoire-chapters{grid-template-columns:minmax(0,1fr)}.page-grimoire .grimoire-intro h1{max-width:17ch}.page-grimoire .grimoire-edition{padding-block:32px 5px}.page-grimoire .grimoire-book{width:250px;min-height:330px}.page-grimoire .book-title{font-size:34px}.page-grimoire .grimoire-facts{gap:9px 18px}.page-grimoire .grimoire-chapters{gap:0}.page-grimoire .grimoire-offer{padding:28px}.page-grimoire .grimoire-offer-layout h2{max-width:20ch}.page-grimoire .grimoire-answer p{padding-left:0}.page-grimoire .grimoire-intro .button{min-height:48px}}
+@media(max-width:680px){.page-grimoire .grimoire-hero-grid,.page-grimoire .grimoire-offer-layout,.page-grimoire .grimoire-chapters{grid-template-columns:minmax(0,1fr)}.page-grimoire .grimoire-edition{padding-block:32px 5px}.page-grimoire .grimoire-book{width:250px;min-height:330px}.page-grimoire .book-title{font-size:34px}.page-grimoire .grimoire-facts{gap:9px 18px}.page-grimoire .grimoire-chapters{gap:0}.page-grimoire .grimoire-offer{padding:28px}.page-grimoire .grimoire-offer-layout h2{max-width:20ch}.page-grimoire .grimoire-answer p{padding-left:0}.page-grimoire .grimoire-intro .button{min-height:48px}}

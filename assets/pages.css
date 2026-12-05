@@ -2,7 +2,7 @@
 :is(.subpage,.legal) main { position:relative; }
 :is(.subpage,.legal) main > section { padding-block:var(--section-y); border-top:1px solid var(--line); }
 :is(.subpage,.legal) main > .hero { border-top:0; padding-block:var(--section-y); }
-:is(.subpage,.legal) h1 { font-size:var(--fs-h1); line-height:1.06; letter-spacing:-.035em; max-width:17ch; margin:0 0 30px; text-wrap:balance; }
+:is(.subpage,.legal) h1 { font-size:var(--fs-h1); line-height:1.1; letter-spacing:-.035em; max-width:18ch; margin:0 0 30px; text-wrap:balance; }
 :is(.subpage,.legal) h2 { font-size:var(--fs-h2); text-wrap:balance; }
 :is(.subpage,.legal) h3 { font-size:var(--fs-h3); margin:0 0 18px; }
 :is(.subpage,.legal) main p { font-size:var(--fs-body); line-height:1.75; color:var(--muted); }
@@ -75,7 +75,7 @@
 /* Manifesto: a calm continuous reader, without panels or a second visual vocabulary. */
 .page-manifesto .manifesto-reading { max-width:940px; padding-block:var(--section-y); }
 .page-manifesto .kicker { font:var(--fs-label) var(--font-mono); letter-spacing:1.7px; text-transform:uppercase; color:var(--flare); margin-bottom:26px; }
-.page-manifesto h1.thesis { max-width:22ch; margin-bottom:34px; }
+.page-manifesto h1.thesis { margin-bottom:34px; }
 .page-manifesto .lede { max-width:68ch; margin:0 0 55px; }
 .page-manifesto .principles { padding:0; border:0; }
 .page-manifesto .principle { display:grid; grid-template-columns:48px minmax(0,1fr); gap:28px; border-top:1px solid var(--line); padding:40px 0; }
@@ -90,7 +90,7 @@
 
 /* Contact: a real address with a deliberate line break opportunity on narrow phones. */
 .page-contact .contact-hero { text-align:center; }
-.page-contact .contact-hero h1 { max-width:20ch; margin-inline:auto; }
+.page-contact .contact-hero h1 { margin-inline:auto; }
 .page-contact .contact-hero .sub { max-width:60ch; margin-inline:auto; }
 .page-contact main > .email-block { text-align:center; padding-block:15px 80px; border:0; }
 .page-contact .email-link { display:inline; color:var(--ion); font:500 var(--fs-h2)/1.35 var(--font-display); letter-spacing:-.035em; text-decoration:underline; text-decoration-color:rgba(95,192,214,.35); text-underline-offset:10px; }
@@ -168,7 +168,6 @@
 
 /* Kit Équipage waitlist page (standalone, French). */
 .page-kit .kit-hero .sub { max-width:62ch; }
-.page-kit h1 { max-width:22ch; }
 .page-kit .kit-status { margin:30px 0 0; padding:18px 22px; max-width:62ch; border:1px solid var(--line); border-left:2px solid var(--ion); border-radius:8px; background:var(--surface); }
 .page-kit .kit-text { max-width:none; }
 .page-kit .kit-text > * { max-width:68ch; }
@@ -255,7 +254,7 @@
 /* Blueprints range page */
 .page-blueprints .bp-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); }
 .page-blueprints .bp-card h3 { font-size:var(--fs-h3); }
-.page-blueprints .bp-card h3 em { font-style:italic; }
+.page-blueprints .bp-card h3 em { font-style:italic; padding-right:.14em; }
 .page-blueprints .bp-status { font:var(--fs-label)/1.6 var(--font-mono); color:var(--ion); text-transform:uppercase; letter-spacing:1px; }
 .page-blueprints .bp-status strong { font-weight:500; }
 .page-blueprints .bp-link { color:var(--ion); text-decoration:underline; text-underline-offset:4px; }
@@ -300,3 +299,24 @@
 /* Contact : la ligne pratique est une phrase, donc Sora et non mono (audit DA A19) */
 .page-contact .email-note, .page-contact .contact-invitation .email-note { font-family:var(--font-body); font-size:var(--fs-note); line-height:1.65; color:var(--quiet); }
 
+
+/* « Vos données » repliées ; consentement et case restent visibles au-dessus (audit DA B5) */
+.page-kit .notice-details { margin:32px 0 0; padding-top:20px; border-top:1px solid var(--line); }
+.page-kit .notice-details summary { cursor:pointer; color:var(--text); font-size:var(--fs-ui); min-height:44px; display:flex; align-items:center; }
+.page-kit .notice-details summary:focus-visible { outline:2px solid var(--ion); outline-offset:4px; border-radius:3px; }
+.page-kit .notice-details p.notice { margin:12px 0 0; padding-top:0; border-top:0; }
+.page-blueprints .bp-grid + .purchase-terms { margin:28px auto 0; text-align:center; max-width:70ch; }
+.page-blueprints .bp-grid + .purchase-terms p { text-align:center; }
+
+/* Shipyard : listes sans boîtes, deux colonnes séparées par des filets (audit DA B6) */
+.page-agentic .feature-grid { gap:0 56px; }
+.page-agentic .feature-item { background:none; border:0; border-top:1px solid var(--line); border-radius:0; padding:24px 0; }
+@media(min-width:601px) { .page-agentic .feature-grid > .feature-item:last-child:nth-child(odd) { grid-column:auto; } }
+/* Équipe : une ligne de portraits en petit et un lien vers la page Crew (audit DA B6) */
+.page-agentic .crew-teaser-row { display:flex; flex-wrap:wrap; gap:20px 28px; list-style:none; margin:0; padding:0; }
+.page-agentic .crew-teaser-row li { display:flex; flex-direction:column; align-items:center; gap:10px; width:84px; font:var(--fs-label)/1.4 var(--font-mono); letter-spacing:1px; text-transform:uppercase; color:var(--muted); }
+.page-agentic .crew-teaser-row img { width:72px; height:72px; border-radius:50%; object-fit:cover; border:1px solid var(--line); }
+
+/* Contact : le bloc « Pour commencer » devient une ligne (audit Iris B8) */
+.page-contact .contact-hint { text-align:center; padding-block:0 var(--section-y); border:0; }
+.page-contact .contact-hint p { max-width:58ch; margin:0 auto; color:var(--muted); }

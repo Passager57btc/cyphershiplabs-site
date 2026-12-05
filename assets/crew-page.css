@@ -60,3 +60,18 @@
 
 .page-crew .fleet-card-badge,
 .page-crew .fleet-card-gear > span { text-transform: uppercase; }
+/* Observatoire : 9 membres en 3 × 3, jamais 4 + 4 + 1 (audit DA A18) */
+@media (min-width: 901px) { .page-crew #observatory-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* Bandeau-lien vers la Fleet, à la place de la section recopiée de l'accueil (audit DA B10) */
+.page-crew .fleet-banner { padding-block: var(--section-y); border-top: 1px solid var(--line); }
+.page-crew .fleet-banner .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; }
+.page-crew .fleet-banner p { margin: 0; max-width: 60ch; }
+/* Téléphone : une carte par ligne, portrait 72 px à gauche (audit DA A26) */
+@media (max-width: 650px) {
+  .page-crew .crew-rail { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .page-crew .crew-card { display: grid; grid-template-columns: 72px minmax(0, 1fr); align-items: center; gap: 0 14px; padding: 12px; }
+  .page-crew .crew-card .crew-portrait { width: 72px; border: 0; border-radius: 8px; }
+  .page-crew .crew-card .crew-portrait img { height: 100%; }
+  .page-crew .crew-copy { padding: 0; }
+  .page-crew .crew-card .crew-role { min-height: 0; margin-bottom: 4px !important; }
+}

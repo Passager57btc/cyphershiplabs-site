@@ -185,7 +185,7 @@ html{scroll-behavior:auto}
 .footer-links{gap:20px}
 }
 /* Shared hierarchy and warm title accents. */
-h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:14ch}
+h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:18ch;text-wrap:balance}
 h1 em,h2 em{color:var(--ion)}
 /* Règle du 30 nov. 2026 (David) : gros titres blancs, mots marquants (<em>) en turquoise ; petites étiquettes et codes en cuivre ; liens et boutons en turquoise */
 .site-navigation a[aria-current="page"]{color:var(--ion);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}

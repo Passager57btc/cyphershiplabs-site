@@ -11,8 +11,7 @@
 .hero-grid{display:flex;align-items:center;padding-block:var(--section-y);min-height:720px}
 .hero-copy{position:relative;z-index:2;width:100%;max-width:660px}
 .hero .eyebrow{display:flex;align-items:center;gap:12px;font-size:var(--fs-label);letter-spacing:1.2px;white-space:nowrap}
-h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:11ch}
-.hero h1{max-width:16ch}
+h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:18ch;text-wrap:balance}
 .hero h1 .hero-agentic{color:var(--ion)}
 .hero-intro{font-family:var(--font-display);font-size:var(--fs-h3);line-height:1.45;margin:0 0 15px;max-width:35ch}
 .hero-detail{font-size:var(--fs-ui);color:var(--muted);line-height:1.75;max-width:47ch;margin:0 0 30px}
@@ -72,7 +71,7 @@ h1{font-size:var(--fs-h1);margin:0 0 30px;max-width:11ch}
 .hero-grid{padding-top:52px;padding-bottom:44px;min-height:0}
 .hero-copy{max-width:580px}
 .hero .eyebrow{letter-spacing:1px;white-space:normal;line-height:1.7;max-width:34ch;gap:9px;margin-bottom:23px}
-h1{line-height:1.02;margin-bottom:25px;max-width:11ch}
+h1{line-height:1.1;margin-bottom:25px}
 .hero-intro{line-height:1.5}
 .hero-detail{line-height:1.7;max-width:46ch;margin-bottom:27px}
 .hero-bottom{padding-block:18px;letter-spacing:1px}
