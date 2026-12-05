@@ -280,3 +280,5 @@ a.button.secondary,a.button.secondary:visited,button.button.secondary{color:var(
 @media(max-width:560px){.gaspard-gear-label,.fleet-card-gear > span{display:none}}
 /* Ligne continue pleine largeur au-dessus du pied de page, pendant de celle du header ; les filets des sections restent à la largeur du contenu (David, 5 déc. nuit) */
 .site-footer{border-top:1px solid var(--line);padding-top:45px}
+/* Pas de filet partiel dans le pied de page, au-dessus du © (David, 5 déc. nuit) */
+.footer-rights{border-top:0;padding-top:0}
