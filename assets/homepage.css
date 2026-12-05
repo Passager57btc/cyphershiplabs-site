@@ -20,16 +20,16 @@ h1{font-size:clamp(52px,5.1vw,74px);margin:0 0 30px;max-width:11ch}
 .hero-bottom{border-top:1px solid var(--line);padding-block:21px;display:flex;align-items:center;justify-content:space-between;font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:1.6px;color:var(--quiet)}
 .hero-bottom a{color:var(--muted)}
 .hero-bottom a span{color:var(--ion);padding-left:10px}
-.studio{padding-top:0}
-.studio-panel{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;padding:65px;background:linear-gradient(110deg,rgba(18,29,44,.93),rgba(13,18,31,.85));border:1px solid var(--line);border-radius:12px}
-.studio h2{font-size:43px;line-height:1.12}
-.studio-copy>p:not(.eyebrow){color:var(--muted);font-size:17px;max-width:42ch;margin:25px 0 28px;line-height:1.75}
-.studio-services{align-self:center}
-.studio-services>div{border-bottom:1px solid var(--line);padding-block:20px}
-.studio-services>div:first-child{padding-top:0}
-.studio-services>div:last-child{border-bottom:0;padding-bottom:0}
-.studio-services h3{font-size:26px;margin:0 0 8px}
-.studio-services p{color:var(--muted);font-size:15px;margin:0;line-height:1.65}
+.shipyard{padding-top:0}
+.shipyard-panel{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;padding:65px;background:linear-gradient(110deg,rgba(18,29,44,.93),rgba(13,18,31,.85));border:1px solid var(--line);border-radius:12px}
+.shipyard h2{font-size:43px;line-height:1.12}
+.shipyard-copy>p:not(.eyebrow){color:var(--muted);font-size:17px;max-width:42ch;margin:25px 0 28px;line-height:1.75}
+.shipyard-offer{align-self:center}
+.shipyard-offer>div{border-bottom:1px solid var(--line);padding-block:20px}
+.shipyard-offer>div:first-child{padding-top:0}
+.shipyard-offer>div:last-child{border-bottom:0;padding-bottom:0}
+.shipyard-offer h3{font-size:26px;margin:0 0 8px}
+.shipyard-offer p{color:var(--muted);font-size:15px;margin:0;line-height:1.65}
 .shipyard-services{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:12px 0 0;padding:0;color:var(--text);font-size:15px;line-height:1.5}
 .shipyard-services li{display:flex;align-items:baseline;gap:7px}
 .shipyard-services li::before{content:"";flex:0 0 4px;height:4px;background:var(--flare);border-radius:50%;transform:translateY(-2px)}
@@ -65,8 +65,8 @@ h1{font-size:clamp(52px,5.1vw,74px);margin:0 0 30px;max-width:11ch}
 .hero .eyebrow{font-size:9px;letter-spacing:.8px}
 .hero-detail{max-width:39ch}
 .actions{gap:20px}
-.studio-panel{gap:45px;padding:45px}
-.studio h2{font-size:38px}
+.shipyard-panel{gap:45px;padding:45px}
+.shipyard h2{font-size:38px}
 }
 @media(max-width:800px){
 .hero-grid{padding-top:52px;padding-bottom:44px;min-height:0}
@@ -77,12 +77,12 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .hero-detail{font-size:18px;line-height:1.7;max-width:46ch;margin-bottom:27px}
 .hero-bottom{padding-block:18px;font-size:8px;letter-spacing:1px}
 .hero-bottom span:first-child{display:none}
-.studio{padding-top:0}
-.studio-panel{grid-template-columns:1fr;padding:35px;gap:40px}
-.studio h2{font-size:36px}
-.studio-copy>p:not(.eyebrow){font-size:18px;line-height:1.7}
-.studio-services h3{font-size:28px}
-.studio-services p{font-size:17px;line-height:1.7}
+.shipyard{padding-top:0}
+.shipyard-panel{grid-template-columns:1fr;padding:35px;gap:40px}
+.shipyard h2{font-size:36px}
+.shipyard-copy>p:not(.eyebrow){font-size:18px;line-height:1.7}
+.shipyard-offer h3{font-size:28px}
+.shipyard-offer p{font-size:17px;line-height:1.7}
 .crew{padding-top:0}
 .crew .section-heading{gap:23px}
 .crew .crew-toolbar{flex-wrap:wrap}
@@ -114,10 +114,10 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .actions .primary{width:100%;justify-content:space-between}
 .actions .text-link{padding-block:1px}
 .hero-bottom{font-size:7px;letter-spacing:.7px}
-.studio,.crew,.contact{padding-top:0}
-.studio-panel{padding:30px 25px}
-.studio h2{font-size:32px}
-.studio-services h3{font-size:27px}
+.shipyard,.crew,.contact{padding-top:0}
+.shipyard-panel{padding:30px 25px}
+.shipyard h2{font-size:32px}
+.shipyard-offer h3{font-size:27px}
 .contact h2{font-size:52px}
 .contact-panel .eyebrow{font-size:9px;letter-spacing:1px}
 .crew-rail{margin-right:-20px;padding-right:20px}
@@ -141,7 +141,7 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .hero-bottom{font-size:11px;letter-spacing:.6px}
 .crew-context{font-size:16px}
 .crew-role{font-size:14px!important}
-.studio-services p{font-size:18px}
+.shipyard-offer p{font-size:18px}
 .crew-card p{font-size:18px}
 }
 
@@ -209,12 +209,12 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .hero h1{font-size:36px;line-height:1.12}
 .hero .hero-intro,.hero .hero-detail{font-size:16px;line-height:1.65}
 .hero-grid{padding-block:40px}
-.studio h2,.contact-panel h2{font-size:28px;line-height:1.18}
-.studio-copy>p:not(.eyebrow),.studio-services p,.contact-panel>p:not(.eyebrow),.crew-card p{font-size:16px;line-height:1.65}
-.studio-services h3,.blueprint-copy h3,.blueprint-next h3{font-size:24px;line-height:1.2}
-.studio-services>div{padding-block:20px}
-.studio-services>div:first-child{padding-top:0}
-.studio-services>div:last-child{padding-bottom:0}
+.shipyard h2,.contact-panel h2{font-size:28px;line-height:1.18}
+.shipyard-copy>p:not(.eyebrow),.shipyard-offer p,.contact-panel>p:not(.eyebrow),.crew-card p{font-size:16px;line-height:1.65}
+.shipyard-offer h3,.blueprint-copy h3,.blueprint-next h3{font-size:24px;line-height:1.2}
+.shipyard-offer>div{padding-block:20px}
+.shipyard-offer>div:first-child{padding-top:0}
+.shipyard-offer>div:last-child{padding-bottom:0}
 .blueprint-copy>p:not(.eyebrow),.blueprint-next>p:not(.eyebrow),.future-direction-card>p:last-child{font-size:16px;line-height:1.65}
 .future-direction-card h2{font-size:24px;line-height:1.2}
 .future-direction-card .future-direction-status{font-size:12px}
@@ -254,18 +254,18 @@ h1{font-size:58px;line-height:1.02;margin-bottom:25px;max-width:11ch}
 .section-heading.section-heading-stack{display:block;max-width:820px;margin-bottom:44px}
 .section-heading.section-heading-stack .section-intro{margin-top:22px;max-width:62ch}
 /* Uniformité de l'accueil (David, 2 déc.) : même taille de grand titre partout (49 px comme Fleet, Crew, Foundry) */
-.home-offer .blueprints-intro .hero-copy h2,.home-offer .studio h2{font-size:clamp(34px,3.6vw,49px);line-height:1.06}
-@media(max-width:800px){.home-offer .blueprints-intro .hero-copy h2,.home-offer .studio h2{font-size:36px;line-height:1.1}}
-@media(max-width:430px){.home-offer .blueprints-intro .hero-copy h2,.home-offer .studio h2{font-size:28px;line-height:1.18}}
+.home-offer .blueprints-intro .hero-copy h2,.home-offer .shipyard h2{font-size:clamp(34px,3.6vw,49px);line-height:1.06}
+@media(max-width:800px){.home-offer .blueprints-intro .hero-copy h2,.home-offer .shipyard h2{font-size:36px;line-height:1.1}}
+@media(max-width:430px){.home-offer .blueprints-intro .hero-copy h2,.home-offer .shipyard h2{font-size:28px;line-height:1.18}}
 /* Shipyard comme Blueprints : texte, titre et bouton à gauche ; les services dans un cadre à droite ; bouton aligné sur le bas du cadre */
-.studio-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(48px,7vw,110px);align-items:start}
-.studio-grid .studio-services{align-self:start;border:1px solid rgba(95,192,214,.25);border-radius:12px;background:linear-gradient(130deg,rgba(23,38,53,.86),rgba(9,15,27,.94));box-shadow:0 30px 80px #0003;padding:26px;position:relative}
-.studio-grid .studio-services:before{content:'';position:absolute;left:26px;right:26px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--ion),transparent);opacity:.7}
-.studio-grid .studio-services>div:first-child{padding-top:0}
-@media(min-width:801px){.studio-grid .studio-copy{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}.studio-grid .studio-copy .button{margin-top:auto}}
-@media(max-width:800px){.studio-grid{grid-template-columns:1fr;gap:40px}.studio-grid .studio-services{padding:22px}}
+.shipyard-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(48px,7vw,110px);align-items:start}
+.shipyard-grid .shipyard-offer{align-self:start;border:1px solid rgba(95,192,214,.25);border-radius:12px;background:linear-gradient(130deg,rgba(23,38,53,.86),rgba(9,15,27,.94));box-shadow:0 30px 80px #0003;padding:26px;position:relative}
+.shipyard-grid .shipyard-offer:before{content:'';position:absolute;left:26px;right:26px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--ion),transparent);opacity:.7}
+.shipyard-grid .shipyard-offer>div:first-child{padding-top:0}
+@media(min-width:801px){.shipyard-grid .shipyard-copy{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}.shipyard-grid .shipyard-copy .button{margin-top:auto}}
+@media(max-width:800px){.shipyard-grid{grid-template-columns:1fr;gap:40px}.shipyard-grid .shipyard-offer{padding:22px}}
 /* Bouton du Shipyard : texte turquoise sur fond transparent, comme les autres boutons secondaires (David, 2 déc.) */
-.home-offer .studio .button.secondary{color:var(--ion)}
+.home-offer .shipyard .button.secondary{color:var(--ion)}
 /* Une seule direction en cours (The Bulwark) : la carte prend toute la largeur (2 déc.) */
 .future-directions-grid{grid-template-columns:1fr}
 /* The Bulwark : carte à sa taille d'avant (une demi-largeur), centrée (David, 2 déc.) */

@@ -57,7 +57,7 @@
 .page-products .status-note { color:var(--muted); font-size:16px; line-height:1.65; max-width:48ch; }
 .page-products #contact { margin-top:68px; }
 
-/* Studio: concrete service cards and the same quiet numbered rhythm as the manifesto. */
+/* Shipyard: concrete service cards and the same quiet numbered rhythm as the manifesto. */
 .page-agentic .steps-list { max-width:900px; }
 .page-agentic .step-row { display:grid; grid-template-columns:54px minmax(0,1fr); gap:26px; padding:32px 0; border-top:1px solid var(--line); }
 .page-agentic .step-row:first-child { padding-top:0; border:0; }
