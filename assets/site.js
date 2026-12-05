@@ -21,7 +21,7 @@
     if (!event.target.closest('.site-header')) closeMenu();
   });
   navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-  window.matchMedia('(min-width: 801px)').addEventListener('change', closeMenu);
+  window.matchMedia('(min-width: 961px)').addEventListener('change', closeMenu);
 })();
 
 // Calypso easter eggs: a console transmission for those who open the tools,

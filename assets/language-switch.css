@@ -3,4 +3,4 @@
 .lang-switch a { color:var(--muted); }
 .lang-switch [aria-current="true"] { color:var(--text); }
 .site-navigation .lang-switch a { padding:0; }
-@media (max-width:800px) { .site-navigation .lang-switch { padding:13px 0; } }
+@media (max-width:960px) { .site-navigation .lang-switch { padding:13px 0; } }

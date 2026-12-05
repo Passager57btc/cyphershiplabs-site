@@ -266,7 +266,7 @@
 .page-kit .lang-hint { margin:0 0 18px; font-size:14px; }
 .page-kit .lang-hint a { color:var(--muted); }
 .page-kit .lang-hint a:hover { color:var(--ion); }
-@media (max-width:800px) { .site-navigation .lang-switch { padding:13px 0; } }
+@media (max-width:960px) { .site-navigation .lang-switch { padding:13px 0; } }
 
 /* Blueprints range page */
 .page-blueprints .bp-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); }
@@ -293,3 +293,13 @@
 }
 /* Blueprints en vente : fond cuivré, les autres restent bleu nuit (29 nov.) */
 .page-blueprints .bp-card.is-live { border-color:#e3b16848; background:linear-gradient(115deg,rgba(35,32,31,.9),rgba(11,21,33,.94)); }
+
+.page-bulwark .kit-hero .eyebrow { font-size: 12px; }
+.page-bulwark .kit-status { max-width: fit-content; }
+.page-bulwark .safeguards .section-heading { margin-bottom: 38px; }
+.page-bulwark .safeguards .kit-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.page-bulwark .safeguards .kit-card h3 { font-size: 24px; }
+.page-bulwark .safeguards .kit-card p { font-size: 18px; }
+@media (max-width: 900px) {
+  .page-bulwark .safeguards .kit-grid { grid-template-columns: 1fr; }
+}
