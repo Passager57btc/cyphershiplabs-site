@@ -1,5 +1,5 @@
 /* The complete crew and Observatory use the same cards as the home page. */
-.page-crew main > .crew { padding-block: 90px; }
+.page-crew main > .crew { padding-block: var(--section-y); }
 .page-crew main > .crew:first-child { border-top: 0; }
 .page-crew .crew-rail {
   display: grid;
@@ -24,7 +24,6 @@
   .page-crew .crew-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 650px) {
-  .page-crew main > .crew { padding-block: 60px; }
   .page-crew .crew-rail { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .page-crew .crew-copy { padding: 15px; }
 }

@@ -55,7 +55,7 @@ button{cursor:pointer}
 .eyebrow{font-family:var(--font-mono);text-transform:uppercase;font-size:var(--fs-label);line-height:1.5;letter-spacing:1.7px;color:var(--flare);font-weight:400;margin:0 0 25px}
 .signal{display:inline-block;background:var(--ion);width:5px;height:5px;border-radius:50%;flex-shrink:0;box-shadow:0 0 8px rgba(95,192,214,.4)}
 em{font-style:normal;color:inherit}
-.button{display:inline-flex;align-items:center;justify-content:center;gap:24px;min-height:54px;padding:15px 24px;font-size:var(--fs-ui);line-height:1.4;border-radius:5px;font-weight:500;transition:background .2s,transform .2s}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:24px;min-height:52px;padding:14px 24px;font-size:var(--fs-ui);line-height:1.4;border-radius:5px;font-weight:500;transition:background .2s,transform .2s}
 .button:hover{transform:translateY(-2px)}
 .primary{background:var(--ion);color:#071019;box-shadow:0 0 34px rgba(95,192,214,.08)}
 .primary:hover{background:#87D3E3}
@@ -64,7 +64,7 @@ em{font-style:normal;color:inherit}
 .text-link{display:inline-flex;align-items:center;gap:14px;font-size:var(--fs-ui);line-height:1.5;white-space:nowrap}
 .text-link span{color:var(--ion)}
 .text-link:hover{color:var(--ion)}
-.section{padding-block:115px;position:relative}
+.section{padding-block:var(--section-y);position:relative}
 .section-heading{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-bottom:44px}
 h2{font-size:var(--fs-h2);margin:0}
 .section-heading .eyebrow{margin-bottom:20px}
@@ -136,7 +136,6 @@ h2{font-size:var(--fs-h2);margin:0}
 }
 @media(max-width:800px){
 .wrap{width:calc(100% - 48px)}
-.section{padding-block:75px}
 .section-heading{grid-template-columns:1fr;gap:25px;margin-bottom:35px}
 h2{line-height:1.1}
 .section-intro{max-width:47ch;line-height:1.7}
@@ -154,7 +153,7 @@ h2{line-height:1.1}
 .footer-main .footer-links{justify-self:auto}
 .footer-links{gap:26px}
 .footer-bottom{flex-direction:column;gap:12px}
-.button{min-height:55px}
+.button{min-height:48px}
 }
 @media(max-width:430px){
 .wrap{width:calc(100% - 40px)}
@@ -163,7 +162,6 @@ h2{line-height:1.1}
 .brand .mark{width:28px;height:28px}
 .menu-toggle{font-size:var(--fs-ui);gap:10px;padding:9px 10px}
 .eyebrow{letter-spacing:1.4px}
-.section{padding-block:62px}
 .product-card{padding:25px 22px}
 .interface-preview{padding-inline:12px}
 .preview-label{left:12px}
@@ -232,7 +230,6 @@ body main .purchase-terms p { font-size:var(--fs-note); }
 body{line-height:1.65}
 h1{line-height:1.12;margin-bottom:24px}
 h2{line-height:1.18}
-.section{padding-block:52px}
 .section-intro,.product-description,.product-sector{line-height:1.65}
 .button{min-height:48px}
 .eyebrow,.product-top .eyebrow{letter-spacing:1.1px}
@@ -245,3 +242,11 @@ main :is(.eyebrow,.fleet-code,.blueprint-next-status,.bp-status,.foundry-ways-ti
 main :is(a.text-link,p a:not(.button),li a:not(.button)){color:var(--ion) !important}
 /* Règle des boutons (David, 2 déc.) : plein = fond turquoise, texte foncé ; transparent = texte et bord turquoise, partout */
 a.button.secondary,a.button.secondary:visited,button.button.secondary{color:var(--ion)}
+/* Badge d'état « En préparation » : une seule forme, non cliquable (audit DA A8). Point creux = pas encore ; point plein = disponible. */
+.state-badge{display:inline-flex;align-items:center;gap:9px;padding:3px 11px;border:1px solid var(--line);border-radius:999px;font-family:var(--font-mono);font-size:var(--fs-label);line-height:1.5;letter-spacing:1.7px;text-transform:uppercase;color:var(--muted);background:none;white-space:nowrap;cursor:default}
+.state-badge::before{content:'';flex:0 0 6px;height:6px;border:1px solid var(--ion);border-radius:50%}
+.state-badge.is-live::before{background:var(--ion)}
+.state-badge.is-live{color:var(--text)}
+@media(max-width:800px){:root{--section-y:64px}}
+/* Boutons d'action en pleine largeur sur téléphone (audit DA C2) */
+@media(max-width:600px){main .button{width:100%}}
