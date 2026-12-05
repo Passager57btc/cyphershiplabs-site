@@ -18,7 +18,7 @@
 .page-kit .kit-offer-facts {
   max-width:62ch;
   margin:26px 0 0;
-  font-size:17px;
+  font-size:var(--fs-body);
   line-height:1.65;
 }
 .page-kit .kit-offer-facts > div,
@@ -40,7 +40,7 @@
 }
 .page-kit .kit-offer-facts dt {
   font-family:var(--font-mono);
-  font-size:12px;
+  font-size:var(--fs-label);
   line-height:1.7;
   letter-spacing:.025em;
   padding-top:3px;
@@ -55,7 +55,7 @@
 }
 .page-kit .kit-hero .kit-note,
 .page-kit .kit-hero .kit-path-note {
-  font-size:16px;
+  font-size:var(--fs-ui);
   line-height:1.6;
 }
 .page-kit .kit-hero .kit-path-note {
@@ -80,7 +80,7 @@
 .page-kit .kit-setup-options {
   max-width:940px;
   margin:0;
-  font-size:18px;
+  font-size:var(--fs-body);
   line-height:1.65;
 }
 .page-kit .kit-setup-options > div {
@@ -109,10 +109,6 @@
   }
 }
 @media (max-width:700px) {
-  .page-kit .kit-offer-facts,
-  .page-kit .kit-setup-options {
-    font-size:16px;
-  }
   .page-kit .kit-setup-options > div {
     grid-template-columns:minmax(0,1fr);
     gap:7px;

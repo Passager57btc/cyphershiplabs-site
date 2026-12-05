@@ -10,11 +10,11 @@
   padding: 0;
 }
 .page-crew .crew-card { min-width: 0; }
-.page-crew .crew-card h3 { font-size: 24px; margin: 0 0 5px; }
-.page-crew .crew-card p { font-size: 16px; line-height: 1.65; }
+.page-crew .crew-card h3 { font-size:var(--fs-h3); margin: 0 0 5px; }
+.page-crew .crew-card p { font-size:var(--fs-note); line-height: 1.65; }
 .page-crew .crew-card .crew-role {
   color: var(--flare) !important;
-  font-size: 13px !important;
+  font-size:var(--fs-label);
 }
 .page-crew .crew-toolbar { margin-bottom: 20px; }
 .page-crew .crew-context { max-width: 70ch; }
@@ -27,20 +27,18 @@
   .page-crew main > .crew { padding-block: 60px; }
   .page-crew .crew-rail { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .page-crew .crew-copy { padding: 15px; }
-  .page-crew .crew-card h3 { font-size: 22px; }
 }
 @media (max-width: 370px) {
   .page-crew .crew-rail { gap: 10px; }
   .page-crew .crew-copy { padding: 12px; }
-  .page-crew .crew-card p { font-size: 14px; }
 }
 
 /* En-tête standard des pages (comme Shipyard, Foundry) puis la grille, sans double espace (David, 2 déc.) */
 .page-crew main > .kit-hero + .crew { padding-top: 0; border-top: 0; }
 .page-crew .observatory-team .section-heading { align-items: end; }
 /* Petit titre de l'Observatoire à la même taille que « The Crew » en haut de page (David, 2 déc.) */
-.page-crew :is(.observatory-team, .fleet-team) .eyebrow { font-size: 11px; line-height: 1.5; letter-spacing: 1.2px; }
-@media (max-width: 480px) { .page-crew :is(.observatory-team, .fleet-team) .eyebrow { font-size: 12px; letter-spacing: 1px; } }
+.page-crew :is(.observatory-team, .fleet-team) .eyebrow { font-size:var(--fs-label); line-height: 1.5; letter-spacing: 1.2px; }
+@media (max-width: 480px) { .page-crew :is(.observatory-team, .fleet-team) .eyebrow { letter-spacing: 1px; } }
 /* Observatoire : même disposition que le haut de page, titre puis texte en dessous (David, 2 déc.) */
 .page-crew :is(.observatory-team, .fleet-team) .section-heading { display: block; max-width: 760px; }
 .page-crew :is(.observatory-team, .fleet-team) .section-heading .section-intro { margin-top: 22px; max-width: 62ch; }
@@ -53,8 +51,8 @@
 .page-crew .fleet-team-link:focus-visible { outline-offset: -3px; }
 
 .page-crew .fleet-card-visual { position: relative; padding-top: 2rem; background: #131827; }
-.page-crew .fleet-card-badge { position: absolute; top: .55rem; left: .7rem; right: .7rem; color: var(--flare); font: .65rem/1.3 var(--font-mono); overflow-wrap: anywhere; }
-.page-crew .fleet-card-gear { position: absolute; right: .5rem; bottom: .5rem; width: 38%; padding: .3rem; border: 1px solid var(--line); border-radius: .4rem; background: #131827; color: var(--flare); font: .6rem/1.25 var(--font-mono); }
+.page-crew .fleet-card-badge { position: absolute; top: .55rem; left: .7rem; right: .7rem; color: var(--flare); font:var(--fs-label)/1.3 var(--font-mono); overflow-wrap: anywhere; }
+.page-crew .fleet-card-gear { position: absolute; right: .5rem; bottom: .5rem; width: 38%; padding: .3rem; border: 1px solid var(--line); border-radius: .4rem; background: #131827; color: var(--flare); font:var(--fs-label)/1.25 var(--font-mono); }
 .page-crew .fleet-card-gear img { width: 100%; height: auto; aspect-ratio: 16/9; border: 0; object-fit: cover; }
 .page-crew .fleet-card-visual { padding-top: 0; }
 .page-crew .fleet-card-badge { position: static; display: block; padding: .55rem .7rem; min-height: 2.85rem; }

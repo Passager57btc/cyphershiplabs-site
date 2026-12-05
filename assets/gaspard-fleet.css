@@ -33,7 +33,7 @@
   margin-bottom: .55rem;
   color: var(--text);
   font-family: var(--font-display);
-  font-size: 24px;
+  font-size:var(--fs-h3);
   font-weight: 500;
   letter-spacing: -.035em;
   line-height: 1.2;
@@ -100,7 +100,7 @@
   padding: .4rem .5rem;
   color: var(--flare);
   font-family: var(--font-mono);
-  font-size: clamp(.56rem, 1.3vw, .72rem);
+  font-size:var(--fs-h2);
   letter-spacing: .03em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -154,7 +154,7 @@
 .fleet-identity-badge {
   display: block;
   color: var(--flare);
-  font: .68rem/1.4 var(--font-mono);
+  font:var(--fs-label)/1.4 var(--font-mono);
   letter-spacing: .02em;
   overflow-wrap: anywhere;
 }
@@ -171,7 +171,7 @@
 
 .gaspard-demo { margin: 1.6rem 0 0; max-width: 34rem; }
 .gaspard-panel .gaspard-demo img { width: 100%; height: auto; min-height: 0; aspect-ratio: 860 / 522; object-fit: contain; border: 1px solid var(--line); border-radius: .55rem; }
-.gaspard-demo figcaption { margin-top: .55rem; color: var(--muted); font: .7rem/1.5 var(--font-mono); }
+.gaspard-demo figcaption { margin-top: .55rem; color: var(--muted); font:var(--fs-label)/1.5 var(--font-mono); }
 .gaspard-demo a { display: block; }
 .foundry-identity { padding: .65rem 1rem; background: #131827; }
 @media (min-width: 721px) {
