@@ -1,7 +1,6 @@
 /* Interior pages share the site shell; these rules own their reading layouts only. */
 :is(.subpage,.legal) main { position:relative; }
-:is(.subpage,.legal) main > section { padding-block:var(--section-y); border-top:1px solid var(--line); }
-:is(.subpage,.legal) main > .hero { border-top:0; padding-block:var(--section-y); }
+:is(.subpage,.legal) main > section { padding-block:var(--section-y); }
 :is(.subpage,.legal) h1 { font-size:var(--fs-h1); line-height:1.1; letter-spacing:-.035em; max-width:18ch; margin:0 0 30px; text-wrap:balance; }
 :is(.subpage,.legal) h2 { font-size:var(--fs-h2); text-wrap:balance; }
 :is(.subpage,.legal) h3 { font-size:var(--fs-h3); margin:0 0 18px; }
@@ -92,7 +91,7 @@
 .page-contact .contact-hero { text-align:center; }
 .page-contact .contact-hero h1 { margin-inline:auto; }
 .page-contact .contact-hero .sub { max-width:60ch; margin-inline:auto; }
-.page-contact main > .email-block { text-align:center; padding-block:15px 80px; border:0; }
+.page-contact main > .email-block { text-align:center; padding-block:var(--section-y) 80px; }
 .page-contact .email-link { display:inline; color:var(--ion); font:500 var(--fs-h2)/1.35 var(--font-display); letter-spacing:-.035em; text-decoration:underline; text-decoration-color:rgba(95,192,214,.35); text-underline-offset:10px; }
 .page-contact .email-link:hover { text-decoration-color:var(--ion); }
 .page-contact .email-note { margin-top:25px; color:var(--quiet); font:var(--fs-note)/1.65 var(--font-mono); }
@@ -157,7 +156,7 @@
   .page-manifesto .principle { grid-template-columns:minmax(0,1fr); gap:18px; padding:32px 0; }
   .page-manifesto .principle h2 { margin-bottom:20px; }
   .page-manifesto blockquote { padding-left:20px; }
-  .page-contact main > .email-block { padding-block:5px 65px; }
+  .page-contact main > .email-block { padding-bottom:65px; }
   .page-legal .include-row { gap:14px; grid-template-columns:16px minmax(0,1fr); }
 }
 
@@ -318,5 +317,5 @@
 .page-agentic .crew-teaser-row img { width:72px; height:72px; border-radius:50%; object-fit:cover; border:1px solid var(--line); }
 
 /* Contact : le bloc « Pour commencer » devient une ligne (audit Iris B8) */
-.page-contact .contact-hint { text-align:center; padding-block:0 var(--section-y); border:0; }
+.page-contact .contact-hint { text-align:center; }
 .page-contact .contact-hint p { max-width:58ch; margin:0 auto; color:var(--muted); }

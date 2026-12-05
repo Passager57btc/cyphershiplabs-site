@@ -1,6 +1,5 @@
 /* The complete crew and Observatory use the same cards as the home page. */
 .page-crew main > .crew { padding-block: var(--section-y); }
-.page-crew main > .crew:first-child { border-top: 0; }
 .page-crew .crew-rail {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -32,12 +31,6 @@
   .page-crew .crew-copy { padding: 12px; }
 }
 
-/* Comme le bandeau de contact de l’accueil, le filet suit la largeur du contenu. */
-.page-crew main > .kit-hero + .crew { padding-top: 0; border-top: 0; }
-.page-crew main > .kit-hero + .crew > .wrap {
-  border-top: 1px solid var(--line);
-  padding-top: var(--section-y);
-}
 .page-crew .observatory-team .section-heading { align-items: end; }
 .page-crew .ark-section-label { font-size: var(--fs-label); margin: 0; }
 /* Observatoire : même disposition que le haut de page, titre puis texte en dessous (David, 2 déc.) */
