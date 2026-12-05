@@ -39,7 +39,7 @@ main .shipyard-offer li {
 main .blueprints-intro .hero-intro {
   font-family: var(--font-body, inherit);
   font-size: var(--fs-body);
-  line-height: var(1.65);
+  line-height: 1.65;
   color: var(--muted);
 }
 
