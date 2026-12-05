@@ -149,3 +149,37 @@
     min-height: 0;
   }
 }
+
+/* Fleet identities accompany the original portraits. */
+.fleet-identity-badge {
+  display: block;
+  color: var(--flare);
+  font: .68rem/1.4 var(--font-mono);
+  letter-spacing: .02em;
+  overflow-wrap: anywhere;
+}
+.portrait-badge {
+  position: absolute;
+  top: .8rem;
+  left: .8rem;
+  z-index: 1;
+  padding: .4rem .55rem;
+  border-radius: .3rem;
+  background: rgba(7, 9, 17, .86);
+}
+.gaspard-plans dd a { color: var(--ion); text-decoration: underline; text-underline-offset: .2em; }
+
+.gaspard-demo { margin: 1.6rem 0 0; max-width: 34rem; }
+.gaspard-panel .gaspard-demo img { width: 100%; height: auto; min-height: 0; aspect-ratio: 860 / 522; object-fit: contain; border: 1px solid var(--line); border-radius: .55rem; }
+.gaspard-demo figcaption { margin-top: .55rem; color: var(--muted); font: .7rem/1.5 var(--font-mono); }
+.gaspard-demo a { display: block; }
+.foundry-identity { padding: .65rem 1rem; background: #131827; }
+@media (min-width: 721px) {
+  .gaspard-panel:has(.gaspard-demo) > .gaspard-figure { align-self: stretch; height: 100%; aspect-ratio: auto; }
+}
+.gaspard-gear-label { white-space: normal; overflow-wrap: anywhere; }
+
+.fleet-identity-badge,
+.fleet-plan-name {
+  text-transform: uppercase;
+}

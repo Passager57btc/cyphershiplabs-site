@@ -149,3 +149,11 @@
     padding: 1rem;
   }
 }
+
+.home-rachel-visual { grid-area: portrait; display: grid; gap: .65rem; min-width: 0; }
+.home-rachel-visual .fleet-identity-badge { margin-bottom: .35rem; }
+.home-rachel-gear img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: .5rem; display: block; }
+.home-rachel-gear img { height: auto; }
+@media (min-width: 1000px) {
+  .home-rachel-visual .fleet-identity-badge { font-size: .59rem; white-space: nowrap; }
+}
