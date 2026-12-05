@@ -19,3 +19,4 @@
 .gaspard-copy h1.mark-title .mark-svg{height:.66em}
 .gaspard-plans--two{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:720px){.gaspard-plans--two{grid-template-columns:minmax(0,1fr)}}
+.mark-inline .mark-svg{display:inline-block;height:.62em;vertical-align:baseline;margin-left:.08em}
