@@ -1,0 +1,94 @@
+/* Harmonie des tailles de texte de l'accueil (David, 5 déc. 2026).
+   Une seule taille pour toutes les petites lettres mono (cuivre ou grises),
+   une seule taille pour les paragraphes, les titres de section alignés. */
+
+/* Petites lettres mono : 12 px partout */
+main .hero .eyebrow,
+main .hero-bottom,
+main .hero-bottom a,
+main .fleet-identity-badge,
+main .gaspard-gear-label,
+main .home-rachel-meta,
+main .home-rachel-meta .fleet-code,
+main .crew-role,
+main .range-heading span,
+main .range-code,
+main .range-state,
+main figcaption,
+.footer-bottom span {
+  font-size: 12px !important;
+  line-height: 1.45;
+}
+main .hero .eyebrow,
+main .home-rachel-meta .fleet-code,
+main .range-heading span:first-child {
+  letter-spacing: 1.7px;
+}
+
+/* Paragraphes : même taille que les autres textes de section */
+main .home-rachel-description,
+main .shipyard-copy > p:not(.eyebrow),
+main .shipyard-offer p {
+  font-size: 18px;
+}
+main .shipyard-offer li {
+  font-size: 16px;
+}
+
+/* Introduction des Blueprints : même style que les autres introductions */
+main .blueprints-intro .hero-intro {
+  font-family: var(--font-body, inherit);
+  font-size: 18px !important;
+  line-height: 1.65 !important;
+  color: var(--muted) !important;
+}
+
+/* Titre du bloc contact : même échelle que les autres titres de section */
+main .contact h2 {
+  font-size: clamp(34px, 3.6vw, 49px);
+  line-height: 1.08;
+}
+
+@media (max-width: 800px) {
+  /* Titre du bloc contact : même taille que les autres titres de section */
+  main .contact h2 {
+    font-size: 36px;
+    line-height: 1.12;
+  }
+
+  /* Carte Rachel : portrait et Pyxis côte à côte, puis l'identité */
+  main .home-rachel {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "portrait" "identity" "description" "action";
+  }
+  main .home-rachel-visual {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem;
+    align-items: stretch;
+  }
+  main .home-rachel-visual > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-width: 0;
+  }
+  main .home-rachel-visual .fleet-identity-badge {
+    margin-bottom: .45rem;
+  }
+  main .home-rachel-portrait,
+  main .home-rachel-gear img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: .5rem;
+  }
+  main .home-rachel-identity {
+    align-self: start;
+  }
+}
+
+/* Codes BP–01… sur une seule ligne avec la taille commune */
+main .range-code { white-space: nowrap; }
+@media (max-width: 800px) {
+  main .range-item { grid-template-columns: 56px minmax(0, 1fr) auto !important; }
+}
