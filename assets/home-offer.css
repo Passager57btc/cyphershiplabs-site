@@ -157,3 +157,10 @@
 @media (min-width: 1000px) {
   .home-rachel-visual .fleet-identity-badge { font-size: .59rem; white-space: nowrap; }
 }
+/* Rachel sur l'accueil : même disposition que Gaspard (David, 5 déc.) */
+.home-rachel-block { margin-top: clamp(2.5rem, 6vw, 4.5rem); }
+.home-rachel-block .gaspard-copy .button { margin-top: 1.6rem; }
+@media (min-width: 721px) {
+  .home-rachel-block .gaspard-panel > .gaspard-figure { align-self: stretch; height: 100%; aspect-ratio: auto; }
+}
+.home-rachel-block .rachel-gear { width: min(34%, 12rem); }
