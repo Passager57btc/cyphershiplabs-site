@@ -17,4 +17,9 @@
 .terms-copy blockquote { margin:26px 0; padding:6px 0 6px 22px; border-left:2px solid var(--flare); color:var(--text); line-height:1.85; }
 @media(max-width:1000px) { .terms-layout { grid-template-columns:180px minmax(0,1fr); gap:35px; } }
 @media(max-width:800px) { .terms-layout { grid-template-columns:minmax(0,1fr); gap:40px; padding-top:0; } .terms-toc { position:static; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 24px; padding-bottom:26px; border-bottom:1px solid var(--line); } }
-@media(max-width:480px) { .terms-section { grid-template-columns:minmax(0,1fr); gap:12px; padding-block:30px; } .terms-number { padding:0; } .terms-toc { gap:4px 14px; } .terms-toc a { gap:9px; } }
+@media(max-width:480px) { .terms-section { grid-template-columns:minmax(0,1fr); gap:12px; padding-block:30px; } .terms-number { padding:0; } .terms-toc { gap:4px 14px; } .terms-toc a { gap:9px; } }/* Mentions légales et conditions : même gabarit, texte 16 px / 1,7 (audit DA A23) */
+.legal main .terms-copy :is(p,li) { font-size:var(--fs-ui); line-height:1.7; }
+.legal main .terms-copy a { color:var(--ion); text-decoration:underline; text-underline-offset:4px; overflow-wrap:anywhere; }
+.page-legal main .terms-section { grid-template-columns:36px minmax(0,1fr); }
+.page-legal main .terms-toc a { color:var(--muted); text-decoration:none; }
+.page-legal main .terms-toc a:hover { color:var(--ion); }
