@@ -98,7 +98,7 @@
 .desktop-break{display:none}
 :where(.home-offer) .hero .eyebrow{letter-spacing:.85px}
 .actions{gap:23px}
-.actions .primary{width:100%;justify-content:space-between}
+.actions .primary{width:100%;justify-content:center;text-align:center}
 .actions .text-link{padding-block:1px}
 .hero-bottom{letter-spacing:.7px}
 .contact{padding-top:0}
