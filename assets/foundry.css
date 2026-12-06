@@ -50,3 +50,9 @@
 /* Image Pyxis à sa taille naturelle (sans effet zoom), centrée en hauteur, étiquette posée sur l'image (David, 5 déc.) */
 .page-foundry .foundry-panel{align-items:center}
 .page-foundry .foundry-panel>.foundry-figure{align-self:center;height:auto;aspect-ratio:auto}
+/* Carte Foundry de l'accueil avec l'image de Pyxis (David, 6 déc.) : même grille que la carte Gaspard */
+.home-foundry-panel.has-figure{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)}
+.home-foundry-figure{position:relative;margin:0;min-width:0;background:#0a1020}
+.home-foundry-figure img{min-height:0;height:100%;aspect-ratio:16/9;object-fit:cover;object-position:center}
+.home-foundry-figure .fleet-identity-badge{position:absolute;top:.75rem;left:.75rem;z-index:1;padding:.4rem .55rem;background:rgba(7,9,17,.86)}
+@media(max-width:720px){.home-foundry-panel.has-figure{grid-template-columns:minmax(0,1fr)}.home-foundry-figure img{height:auto}}
