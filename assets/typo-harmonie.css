@@ -91,3 +91,14 @@ main .range-code { white-space: nowrap; }
 @media (max-width: 800px) {
   .site-footer .footer-main > p { align-self: stretch; text-align: center; }
 }
+
+/* 6 déc. 2026 (David) : le texte d'ouverture prend la même taille que les autres paragraphes */
+main .hero .hero-detail {
+  font-size: var(--fs-body);
+}
+/* En mobile, la phrase d'accroche reste un cran au-dessus des paragraphes */
+@media (max-width: 430px) {
+  main .hero .hero-intro {
+    font-size: 20px;
+  }
+}

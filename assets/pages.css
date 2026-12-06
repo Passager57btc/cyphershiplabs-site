@@ -295,7 +295,7 @@
 .page-404 main > .hero { width:100%; }
 .page-404 .site-footer { margin-top:auto; }
 
-/* Contact : la ligne pratique est une phrase, donc Sora et non mono (audit DA A19) */
+/* Contact : la ligne pratique est une phrase, donc police du texte et non mono (audit DA A19) */
 .page-contact .email-note, .page-contact .contact-invitation .email-note { font-family:var(--font-body); font-size:var(--fs-note); line-height:1.65; color:var(--quiet); }
 
 

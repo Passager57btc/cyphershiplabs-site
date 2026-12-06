@@ -6,12 +6,6 @@ h1,h2,h3{font-family:var(--font-display);font-weight:500;letter-spacing:-.035em;
   src: url('/assets/fonts/familjen-grotesk-variable.woff2');
 }
 @font-face {
-  font-family: 'Sora';
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('/assets/fonts/sora-variable.woff2') format('woff2');
-}
-@font-face {
   font-family: 'Plex Mono';
   font-weight: 400;
   font-display: swap;
@@ -23,7 +17,7 @@ h1,h2,h3{font-family:var(--font-display);font-weight:500;letter-spacing:-.035em;
   font-display: swap;
   src: url('/assets/fonts/ibm-plex-mono-medium.woff2') format('woff2');
 }
-:root{--void:#070911;--surface:#0D0D1C;--text:#F1F0FF;--muted:#B5B7CD;--quiet:#939BB6;--ion:#5FC0D6;--flare:#E3B168;--line:rgba(170,194,219,.17);--font-display:'Familjen Grotesk',sans-serif;--font-body:'Sora',sans-serif;--font-mono:'Plex Mono',monospace;
+:root{--void:#070911;--surface:#0D0D1C;--text:#F1F0FF;--muted:#B5B7CD;--quiet:#939BB6;--ion:#5FC0D6;--flare:#E3B168;--line:rgba(170,194,219,.17);--font-display:'Familjen Grotesk',sans-serif;--font-body:'Familjen Grotesk',sans-serif;--font-mono:'Plex Mono',monospace;
 /* Échelle typographique (audit DA, 5 déc. 2026) : 7 tailles, rien d'autre. Hors échelle : lettrages (GASPARD, RACHEL, PYXIS), logo, couverture du livre. */
 --fs-label:12px;--fs-note:14px;--fs-ui:16px;--fs-body:18px;--fs-h3:24px;--fs-h2:clamp(30px,3.4vw,44px);--fs-h1:clamp(36px,4.4vw,64px);
 --section-y:96px}
