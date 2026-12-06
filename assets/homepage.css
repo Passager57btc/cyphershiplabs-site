@@ -52,7 +52,7 @@
 .crew-footer{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-top:22px}
 .crew-footer p{color:var(--quiet);font-size:var(--fs-note);line-height:1.65;margin:0}
 .contact{padding-top:0}
-.contact-panel{text-align:center;border-bottom:1px solid var(--line);padding-block:var(--section-y);background:radial-gradient(ellipse at 50% 70%,rgba(51,128,154,.075),transparent 65%)}
+.contact-panel{text-align:center;padding-block:var(--section-y);background:radial-gradient(ellipse at 50% 70%,rgba(51,128,154,.075),transparent 65%)}
 .contact h2{font-size:var(--fs-h2);line-height:1.06}
 .contact p:not(.eyebrow){color:var(--muted);margin:27px 0 30px;font-size:var(--fs-body)}
 @media(min-width:1600px){
