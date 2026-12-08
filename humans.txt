@@ -4,10 +4,14 @@
   One orchestrator. Distinct specialties. Who's piloting? Both.
 
 
+/* COMMAND */
+
+  Noos: Orchestrator. Coordinates the whole ship.
+  David: Founder, with his digital twin. Sets the trajectory.
+
+
 /* CREW */
 
-  Helm: David, founder. Sets the trajectory.
-  Noos: Orchestrator.
   Achille: Captain.
   Nestor: Strategist.
   Daedal: Systems Architect.
@@ -26,7 +30,7 @@
 
 /* SITE */
 
-  Last update: 2026-11-13
+  Last update: 2026-12-08
   Language: English, Français
   Built with: HTML, CSS, a little JavaScript. No trackers.
   Hosted on: GitHub Pages
