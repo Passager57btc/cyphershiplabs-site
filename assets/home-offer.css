@@ -1,5 +1,5 @@
 /* Homepage offer: the Blueprints family leads, with availability kept explicit. */
-.home-offer .offer-hero .hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(48px,7vw,110px);min-height:650px;padding-block:var(--section-y)}
+.home-offer .offer-hero .hero-grid{display:grid;min-height:650px;padding-block:var(--section-y)}
 .home-offer .offer-hero .hero-copy{max-width:740px}
 .home-offer .offer-hero h2{font-size:var(--fs-h2);line-height:1.07;max-width:none;letter-spacing:-.045em;margin-bottom:30px}
 .home-offer .offer-hero .hero-intro{font-size:var(--fs-h3);line-height:1.6;max-width:37ch;color:var(--text);margin-bottom:17px}
@@ -46,7 +46,7 @@
 .home-book .book-orbit span{position:relative;display:grid;place-items:center;width:30px;height:30px;color:var(--flare);border:1px solid #e3b16888;background:#111e2a;border-radius:50%;font:10px var(--font-mono)}
 .home-book .book-orbit span:last-child{color:var(--ion);border-color:#5fc0d688}
 .home-book .book-footer{color:var(--quiet);font:var(--fs-label)/1.9 var(--font-mono);letter-spacing:.08em}
-@media(max-width:1100px){.home-offer .offer-hero .hero-grid{gap:45px;grid-template-columns:1.1fr .9fr}.home-offer .home-grimoire{padding:40px;gap:40px}.offer-range{padding-inline:22px}}
+@media(max-width:1100px){.home-offer .home-grimoire{padding:40px;gap:40px}.offer-range{padding-inline:22px}}
 @media(max-width:800px){.home-offer .offer-hero .hero-grid{grid-template-columns:1fr;gap:44px;padding-block:46px;min-height:0}.home-offer .offer-hero .hero-copy{max-width:620px}.home-offer .offer-hero h2{margin-bottom:25px}.home-offer .offer-hero .hero-intro{max-width:42ch}.home-offer .offer-hero .hero-detail{max-width:44ch}.offer-range{width:100%;max-width:620px}.range-caption{margin-top:20px}.range-heading{padding-bottom:20px}.home-offer .home-grimoire{grid-template-columns:1fr;padding:34px;gap:32px}.home-book-wrap{padding:16px 20px 10px}.home-book{max-width:230px}}
 @media(max-width:480px){.home-offer .offer-hero h2{line-height:1.1}.home-offer .offer-hero .actions .button{font-size:var(--fs-ui);gap:22px;padding-inline:20px}.offer-range{padding:22px 20px 18px}.range-heading{letter-spacing:1px}.range-link{grid-template-columns:34px minmax(0,1fr) 15px;gap:2px 8px;padding-block:13px}.range-state{grid-column:2;margin-top:4px}.home-offer .home-grimoire{padding:28px 22px}.home-offer .home-grimoire .button{font-size:var(--fs-ui);padding-inline:17px;gap:12px}}
 @media(max-width:360px){.home-offer .offer-hero .hero-grid{padding-top:36px}.home-offer .offer-hero .actions .button{font-size:var(--fs-ui);padding-inline:17px;gap:18px}.home-offer .home-grimoire .button{font-size:var(--fs-ui)}}
@@ -65,8 +65,24 @@
 }
 /* Blueprints en vente : même fond cuivré que le Grimoire (29 nov.) ; ceux en préparation restent bleu nuit */
 .blueprint-next.is-live{border-color:#e3b16848;background:linear-gradient(115deg,rgba(35,32,31,.9),rgba(11,21,33,.94))}
-/* Blueprints (29 nov., David) : bloc de gauche aligné en haut sur la liste 01–05, sur grand écran */
-@media(min-width:801px){.home-offer .offer-hero .hero-grid{align-items:start}.home-offer .offer-hero .hero-copy,.home-offer .offer-range{align-self:start}}
+/* Align the two desktop cards to the same columns and to the copper lettering. */
+@media(min-width:801px){
+.home-offer :is(.offer-hero .hero-grid,.shipyard-grid){
+  grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);
+  column-gap:clamp(48px,7vw,110px);
+  align-items:start;
+}
+.home-offer :is(.blueprints-intro .offer-range,.shipyard-grid .shipyard-offer){
+  align-self:start;
+  margin-block-start:4px;
+}
+}
+@media(min-width:801px) and (max-width:1100px){
+.home-offer :is(.offer-hero .hero-grid,.shipyard-grid){
+  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  column-gap:45px;
+}
+}
 
 /* Blueprints : bouton aligné sur le bas de la liste ; cadres cuivre (disponible) et gris (pas encore) (David, 2 déc.) */
 .home-offer .blueprints-intro .blueprints-all{margin:28px 0 0}

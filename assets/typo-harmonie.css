@@ -87,11 +87,6 @@ main .range-code { white-space: nowrap; }
   main .range-item { grid-template-columns: 56px minmax(0, 1fr) auto; }
 }
 
-/* Devise du pied de page centrée en mobile (David, 5 déc.) */
-@media (max-width: 800px) {
-  .site-footer .footer-main > p { align-self: stretch; text-align: center; }
-}
-
 /* 6 déc. 2026 (David) : le texte d'ouverture prend la même taille que les autres paragraphes */
 main .hero .hero-detail {
   font-size: var(--fs-body);
