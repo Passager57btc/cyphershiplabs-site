@@ -56,7 +56,7 @@
 .page-crew .fleet-card-badge,
 .page-crew .fleet-card-gear > span { text-transform: uppercase; }
 /* Observatoire : 9 membres en 3 × 3, jamais 4 + 4 + 1 (audit DA A18) */
-@media (min-width: 901px) { .page-crew #observatory-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 901px) { .page-crew #observatory-rail > :nth-child(3n + 1) { grid-column-start: 1; } }
 /* Téléphone : une carte par ligne, portrait 72 px à gauche (audit DA A26) */
 @media (max-width: 650px) {
   .page-crew .crew-rail { grid-template-columns: minmax(0, 1fr); gap: 10px; }

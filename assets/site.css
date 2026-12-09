@@ -285,3 +285,15 @@ main :is(.eyebrow,.rachel-id):has(+ :is(h1,h2,h3,h4,p,.foundry-ways)){
 main :is(.eyebrow,.rachel-id) + :is(h1,h2,h3,h4,p,.foundry-ways){
   margin-block-start:0 !important;
 }
+
+/* Balance translated lines in the centered closing sections. */
+:is(.contact-panel,.cta-band) > :is(.eyebrow,h2,p),
+.cta-band .purchase-terms p{
+  text-wrap:balance;
+}
+.cta-band .purchase-terms{
+  max-width:48ch;
+  margin-inline:auto;
+  font-size:var(--fs-note);
+  text-align:inherit;
+}
