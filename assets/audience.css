@@ -1,0 +1,61 @@
+.audience-notice {
+  position: fixed;
+  z-index: 30;
+  inset-inline-end: max(16px, env(safe-area-inset-right));
+  inset-block-end: max(16px, env(safe-area-inset-bottom));
+  inline-size: min(396px, calc(100% - 32px));
+  max-block-size: calc(100dvh - 32px);
+  overflow: auto;
+  box-sizing: border-box;
+  padding: 18px;
+  background: #121726;
+  border: 1px solid #3c465c;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px #06081299;
+  color: var(--text, #f1f0ff);
+  font: 15px/1.5 var(--font-body, system-ui, sans-serif);
+}
+
+.audience-notice h2 {
+  margin: 0 0 6px;
+  color: var(--flare, #e3b168);
+  font: 600 18px/1.3 var(--font-display, system-ui, sans-serif);
+}
+
+.audience-notice p {
+  margin: 0 0 14px;
+}
+
+.audience-notice > a {
+  display: inline-block;
+  margin-block-start: 10px;
+  text-decoration: underline;
+}
+
+.audience-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.audience-actions button {
+  min-inline-size: 110px;
+  min-block-size: 44px;
+  padding: 8px 16px;
+  border: 1px solid #647187;
+  border-radius: 5px;
+  background: #1b2335;
+  color: #f1f0ff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.audience-actions button:hover {
+  border-color: var(--ion, #5fc0d6);
+}
+
+.audience-actions button:focus-visible,
+.audience-notice a:focus-visible {
+  outline: 2px solid var(--ion, #5fc0d6);
+  outline-offset: 3px;
+}
