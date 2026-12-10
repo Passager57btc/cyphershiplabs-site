@@ -252,8 +252,17 @@
 
 /* Blueprints range page */
 .page-blueprints .bp-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); }
-.page-blueprints .bp-card h3 { font-size:var(--fs-h3); }
-.page-blueprints .bp-card h3 em { font-style:italic; padding-right:.14em; }
+/* The two product cards share rows when both columns fit. */
+.page-blueprints #les-blueprints > .wrap { container:blueprint-cards / inline-size; }
+@supports (grid-template-rows: subgrid) {
+  @container blueprint-cards (min-width: 622px) {
+    .page-blueprints .bp-grid { row-gap:0; }
+    .page-blueprints .bp-card { display:grid; grid-row:span 6; grid-template-rows:subgrid; }
+    .page-blueprints .bp-card > p:last-child { grid-row:6; }
+  }
+}
+.page-blueprints .bp-card .mark-title { font-size:clamp(24px,3vw,32px); margin:0 0 18px; }
+.page-blueprints .bp-card .mark-svg { height:.8em; }
 .page-blueprints .bp-status { font:var(--fs-label)/1.6 var(--font-mono); color:var(--ion); text-transform:uppercase; letter-spacing:1px; }
 .page-blueprints .bp-status strong { font-weight:500; }
 .page-blueprints .bp-link { color:var(--ion); text-decoration:underline; text-underline-offset:4px; }
