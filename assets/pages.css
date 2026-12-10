@@ -318,12 +318,18 @@
 
 /* Shipyard : listes sans boîtes, deux colonnes séparées par des filets (audit DA B6) */
 .page-agentic .feature-grid { gap:0 56px; }
+.page-agentic .feature-group + .feature-group { margin-top:38px; }
+.page-agentic .feature-group h3 { font-size:var(--fs-h3); margin:0 0 16px; }
 .page-agentic .feature-item { background:none; border:0; border-top:1px solid var(--line); border-radius:0; padding:24px 0; }
 @media(min-width:601px) { .page-agentic .feature-grid > .feature-item:last-child:nth-child(odd) { grid-column:auto; } }
 /* Équipe : une ligne de portraits en petit et un lien vers la page Crew (audit DA B6) */
-.page-agentic .crew-teaser-row { display:flex; flex-wrap:wrap; gap:20px 28px; list-style:none; margin:0; padding:0; }
-.page-agentic .crew-teaser-row li { display:flex; flex-direction:column; align-items:center; gap:10px; width:84px; font:var(--fs-label)/1.4 var(--font-mono); letter-spacing:1px; text-transform:uppercase; color:var(--muted); }
-.page-agentic .crew-teaser-row img { width:72px; height:72px; border-radius:50%; object-fit:cover; border:1px solid var(--line); }
+.page-agentic .crew-teaser-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 14px; list-style:none; margin:0; padding:0; }
+.page-agentic .crew-teaser-row li { display:flex; flex-direction:column; align-items:center; gap:5px; text-align:center; }
+.page-agentic .crew-teaser-row img { width:clamp(60px,10vw,72px); height:auto; aspect-ratio:1; margin-bottom:4px; border-radius:50%; object-fit:cover; border:1px solid var(--line); }
+.page-agentic .crew-teaser-name { font:var(--fs-label)/1.4 var(--font-mono); letter-spacing:1px; text-transform:uppercase; color:var(--text); }
+.page-agentic .crew-teaser-role { font-size:var(--fs-note); line-height:1.35; color:var(--muted); text-wrap:balance; }
+@media(min-width:520px) { .page-agentic .crew-teaser-row { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+@media(min-width:1080px) { .page-agentic .crew-teaser-row { grid-template-columns:repeat(8,minmax(0,1fr)); } }
 
 /* Contact : le bloc « Pour commencer » devient une ligne (audit Iris B8) */
 .page-contact .contact-hint { text-align:center; }
