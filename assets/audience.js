@@ -1,6 +1,6 @@
 (() => {
   const settings = document.currentScript;
-  const token = '';
+  const token = '248744d7959f4027bbc3dbdea11961b7';
   const key = 'cyphership-audience-opt-out';
   const publicSite = location.origin === 'https://cyphershiplabs.com';
   const preview = ['127.0.0.1', 'localhost'].includes(location.hostname);
