@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="522" viewBox="0 0 860 522" lang="fr" role="img" aria-labelledby="title desc">
+  <title id="title">Gaspard · Dar Saffran</title>
+  <desc id="desc">Bonsoir, pourriez-vous m’apporter une serviette de plus en chambre 4 ? Bien sûr, Léa. J’ai transmis votre demande à l’équipe pour la chambre 4.</desc>
+  <rect width="860" height="522" fill="#09121d"/>
+  <rect width="860" height="100" fill="#183648"/>
+  <circle cx="58" cy="50" r="32" fill="#75d9e3"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f3f8ff" font-size="34">
+    <text x="58" y="62" text-anchor="middle" fill="#102635" font-weight="bold">G</text>
+    <text x="112" y="62" font-weight="bold">Gaspard · Dar Saffran</text>
+    <path d="M804 136H164Q144 136 144 156V268Q144 288 164 288H804Q824 288 824 268V154L840 136Z" fill="#125953"/>
+    <text x="172" y="198">Bonsoir, pourriez-vous m’apporter<tspan x="172" dy="47">une serviette de plus en chambre 4 ?</tspan></text>
+    <path d="M20 326H710Q730 326 730 346V458Q730 478 710 478H56Q36 478 36 458V344Z" fill="#20354b"/>
+    <text x="64" y="388">Bien sûr, Léa. J’ai transmis votre<tspan x="64" dy="47">demande à l’équipe pour la chambre 4.</tspan></text>
+  </g>
+</svg>
