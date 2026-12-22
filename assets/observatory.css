@@ -1,0 +1,14 @@
+/* Accueil : Rachel en une ligne, The Observatory, puis Foundry et Bulwark en bref. */
+.home-fleet-next{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin:28px 0 0;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:var(--fs-ui)}
+.home-fleet-next .fleet-code{font:var(--fs-label)/1.6 var(--font-mono);letter-spacing:1.2px}
+.observatory-panel{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center;padding:44px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(120deg,rgba(17,27,41,.94),rgba(9,17,29,.94))}
+.observatory-copy h3{font-family:var(--font-display);font-weight:500;font-size:var(--fs-h3);line-height:1.3;margin:0 0 16px}
+.observatory-copy p:not(.eyebrow){color:var(--muted);font-size:var(--fs-ui);line-height:1.75;margin:0 0 26px}
+.observatory-copy p.verdict{color:var(--ion);font:var(--fs-label)/1.6 var(--font-mono);letter-spacing:.6px;margin-bottom:16px}
+.observatory-panel figure{margin:0}
+.observatory-panel img{display:block;width:100%;height:auto;border-radius:8px}
+.home-pillars ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.home-pillars li{display:grid;grid-template-columns:180px minmax(0,1fr) auto;gap:32px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line)}
+.home-pillars li p{margin:0!important}
+.home-pillars li>p:not(.eyebrow){color:var(--muted);font-size:var(--fs-ui);line-height:1.7}
+@media(max-width:800px){.observatory-panel{grid-template-columns:1fr;gap:30px;padding:26px 22px}.observatory-panel figure{order:-1}.home-pillars li{grid-template-columns:1fr;gap:10px;padding:24px 0}}
