@@ -49,3 +49,4 @@
 .page-observatory main>section>.wrap{border-top:0}
 .page-observatory main>section~section::before{content:none}
 .home-offer .blueprints .hero-copy .actions{margin-top:26px}
+.page-observatory .obs-body p+p{margin-top:14px}
