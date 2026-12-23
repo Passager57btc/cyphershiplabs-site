@@ -28,7 +28,7 @@
 .shipyard-offer>div:last-child{border-bottom:0;padding-bottom:0}
 .shipyard-offer h3{font-size:var(--fs-h3);margin:0 0 8px}
 .shipyard-offer p{color:var(--muted);font-size:var(--fs-ui);margin:0;line-height:1.65}
-.shipyard-services{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:12px 0 0;padding:0;color:var(--text);font-size:var(--fs-ui);line-height:1.5}
+.shipyard-services{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;list-style:none;margin:12px 0 0;padding:0;color:var(--text);font-size:var(--fs-ui);line-height:1.5}
 .shipyard-services li{display:flex;align-items:baseline;gap:7px}
 .shipyard-services li::before{content:"";flex:0 0 4px;height:4px;background:var(--flare);border-radius:50%;transform:translateY(-2px)}
 .shipyard-services a{color:var(--ion);text-decoration:underline;text-underline-offset:3px}

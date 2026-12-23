@@ -125,7 +125,7 @@ h2{font-size:var(--fs-h2);margin:0}
 }
 @media(min-width:961px){
 .header-inner{gap:clamp(16px,calc(5vw - 39px),28px)}
-.site-navigation{gap:clamp(10px,calc(7.5vw - 62px),34px)}
+.site-navigation{gap:clamp(8px,calc(7.5vw - 64px),34px)}
 .site-navigation > a{white-space:nowrap}
 }
 @media(max-width:960px){
